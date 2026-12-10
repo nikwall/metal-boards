@@ -1,4 +1,4 @@
-import { mainChart, lineChart, tileSpark, parseT, fmtDay, fmtMonth, valueAt, interp } from "./charts.js?v=20261210g";
+import { mainChart, lineChart, tileSpark, parseT, fmtDay, fmtMonth, valueAt, interp } from "./charts.js?v=20261210h";
 
 /* ------------------------------------------------------------------ setup */
 const METAL = document.documentElement.dataset.metal;
@@ -44,7 +44,7 @@ const GROUPS = [["geopolitics", "Geopolitics"], ["policy", "Policy"], ["market",
 const GROUP_INTRO = {
   geopolitics: "Wars, sanctions and threats, read from newspaper-based indices; for supply-concentrated metals, who is involved matters more than how much is going on.",
   policy: "Central banks, trade and industrial policy: the Fed's path, real yields, the dollar, tariffs, duties and rules on what cars and solar panels must contain.",
-  market: "Prices, positioning and physical demand: gold, the industrial cycle, relative prices, the trend, hedge funds and exchange stocks.",
+  market: "Prices, positioning and physical demand: gold, the industrial cycle, relative prices, the trend and hedge funds.",
 };
 
 const surname = (n) => n.trim().match(/((?:[Dd]e |[Vv]an |[Vv]on |[Dd]el )?\S+)$/)[1];
@@ -455,7 +455,7 @@ function renderResearch() {
     <div class="scroll"><table class="src"><thead><tr><th>Source</th><th>Latest</th><th>Status</th></tr></thead><tbody>
       ${Object.entries(B.status || {}).filter(([k]) => !k.startsWith("forecast_") || k === `forecast_${METAL}`).map(([k, s]) => `<tr><td>${esc(k.replace(/^snap_/, "").replace(/_/g, " "))}</td><td class="nw">${esc(s.last || "")}</td><td>${s.ok ? "ok" : s.ok === false ? `failed: ${esc(s.note || "")}` : "cached"}</td></tr>`).join("")}
     </tbody></table></div>
-    <p class="note">All data are free and public. Prices and implied volatility via Yahoo Finance (CME and Cboe data); yields from the US Treasury; the dollar from the Federal Reserve; geopolitical and trade policy uncertainty from Caldara, Iacoviello and co-authors; positions from the CFTC; vault stocks from CME Group; car sales from the BEA; the 10-year outlook from the Philadelphia Fed's Survey of Professional Forecasters; Fed projections from the FOMC. Raw series are not republished; only derived figures are. Not investment advice.</p>
+    <p class="note">All data are free and public. Prices and implied volatility via Yahoo Finance (CME and Cboe data); yields from the US Treasury; the dollar from the Federal Reserve; geopolitical and trade policy uncertainty from Caldara, Iacoviello and co-authors; positions from the CFTC; car sales from the BEA; the 10-year outlook from the Philadelphia Fed's Survey of Professional Forecasters; Fed projections from the FOMC. Raw series are not republished; only derived figures are. Not investment advice.</p>
   </div>`;
   lineChart($("#c-beta"), { t: GL.beta.t.map(parseT), y: GL.beta.b, band: { lo: GL.beta.lo, hi: GL.beta.hi }, fmt: (x) => nf(1).format(x), height: 180, label: `Rolling two-year beta of ${CFG.name.toLowerCase()} to gold` });
   lineChart($("#c-ratio"), { t: GL.ratio.series.t.map(parseT), y: GL.ratio.series.v, fmt: (x) => nf(METAL === "silver" ? 0 : 1).format(x), height: 180, label: GL.ratio.name });

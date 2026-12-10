@@ -18,7 +18,7 @@ Every trading day the board turns the last settled close into a full distributio
 
 ### Data
 
-All free and public: CME and Cboe prices via Yahoo Finance, US Treasury yield curves, the Federal Reserve's broad dollar index and FOMC projections, the Philadelphia Fed's Survey of Professional Forecasters, the geopolitical risk and trade policy uncertainty indices of Caldara, Iacoviello and co-authors, CFTC Commitments of Traders, CME depository statistics and BEA vehicle sales. Gold's outlook comes from the gold board. The published forecasts in `data/static/targets.json` were each checked against the article cited.
+All free and public: CME and Cboe prices via Yahoo Finance, US Treasury yield curves, the Federal Reserve's broad dollar index and FOMC projections, the Philadelphia Fed's Survey of Professional Forecasters, the geopolitical risk and trade policy uncertainty indices of Caldara, Iacoviello and co-authors, CFTC Commitments of Traders and BEA vehicle sales. Gold's outlook comes from the gold board. The published forecasts in `data/static/targets.json` were each checked against the article cited.
 
 ## Run locally
 

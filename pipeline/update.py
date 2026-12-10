@@ -136,8 +136,8 @@ def fetch_all(offline: bool) -> dict:
         "tpu": s_of(c("tpu_daily", S.tpu_daily, offline, full=True)),
         "cot_silver": c("cftc_silver", S.cftc("084691"), offline),
         "cot_palladium": c("cftc_palladium", S.cftc("075651"), offline),
-        "stocks_silver": c("cme_stocks_silver", S.cme_stocks("silver"), offline),
-        "stocks_palladium": c("cme_stocks_palladium", S.cme_stocks("palladium"), offline),
+        # CME depository stocks (S.cme_stocks) are not fetched: CME answers GitHub's runners with HTTP 403,
+        # so the board could not keep the record current
         "cars": s_of(c("bea_light_vehicles", S.bea_light_vehicles, offline, full=True)),
     }
     D["be10"] = (D["nom10"] - D["real10"]).dropna()
@@ -429,30 +429,6 @@ def build_metal(key: str, D: dict, snap: dict, refs: dict, record: bool, offline
                  refs=["kang2020", "gorton2013"], spark=spark(net, 1), hist=hist(net, years=15, nd=1),
                  source=f"CFTC Commitments of Traders, disaggregated, code {cfg['cftc']}"))
 
-    # exchange stocks (CME snapshots; history is the board's own record)
-    st = D[f"stocks_{key}"]
-    # the record exists nowhere else: if the raw cache was lost, rebuild earlier days from the last board
-    old = next((x for x in prev.get("drivers", []) if x["id"] == "stocks" and x.get("hist")), None)
-    if old:
-        oh = pd.Series([v * 1e6 for v in old["hist"]["v"]], index=pd.to_datetime(old["hist"]["t"]))
-        miss = oh.index.difference(st.index if st is not None and len(st) else pd.DatetimeIndex([]))
-        if len(miss):
-            add_ = pd.DataFrame({"registered": np.nan, "eligible": np.nan, "total": oh[miss]}, index=miss)
-            st = add_ if st is None or not len(st) else pd.concat([st, add_]).sort_index()
-    if not st.empty:
-        tot = st["total"] / 1e6
-        reg = st["registered"] / 1e6
-        unit = "Moz"
-        dlt = (f"{100 * (tot.iloc[-1] / tot.iloc[0] - 1):+.1f}% since {fmt_date(tot.index[0])}" if len(tot) > 1
-               else f"registered {reg.iloc[-1]:.{1 if key == 'silver' else 2}f} {unit}; history starts {fmt_date(tot.index[0])}")
-        add(dict(id="stocks", group="market", name=f"{'COMEX' if key == 'silver' else 'NYMEX'} vault stocks", value=f"{tot.iloc[-1]:.{1 if key == 'silver' else 2}f} {unit}",
-                 date=tot.index[-1].strftime("%Y-%m-%d"), change=dlt, signal=None, unit=unit,
-                 reading=("Metal in exchange-approved vaults; 'registered' is the part on warrant and deliverable against futures. Falling stocks and a rising share of registered metal signal tightness, as before the London squeeze of October 2025; in 2025 tariff fears pulled metal into New York."
-                          if key == "silver" else
-                          "Metal in exchange-approved vaults; 'registered' is the part deliverable against futures. Palladium stocks are small next to annual demand, which is why squeezes in this market can be sharp."),
-                 rule=f"Context only: CME publishes today's stocks but no history, so the board keeps its own daily record, which starts on {fmt_date(tot.index[0])}.",
-                 phrase={0: "exchange stocks"}, refs=["fama1987", "pindyck2001"] + (["radomski2026"] if key == "silver" else []), spark=[r(v, 2) for v in tot.values[-120:]], hist={"t": dates(tot.index), "v": [r(v, 3) for v in tot.values]},
-                 source="CME Group depository statistics (daily snapshot)"))
 
     # POLICY ---------------------------------------------------------
     real10 = D["real10"]
