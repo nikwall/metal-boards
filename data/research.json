@@ -1,0 +1,1096 @@
+{
+ "lessons": [
+  {
+   "h": "No one reliably forecasts the direction",
+   "p": "Up to a year ahead, futures prices and analysts' targets do about as well as assuming no change. Silver futures missed by 0.98 to 1.03 times as much as a no-change forecast at horizons of one to twelve months. The LBMA survey's median missed the year's average price by about 9% (1997–2024); simply carrying last year's close forward missed by 10.5% for silver and 14.7% for palladium (2002–2025).",
+   "refs": [
+    "chinn2014",
+    "kwas2021",
+    "lamprecht2025"
+   ]
+  },
+  {
+   "h": "The futures price is carry, not a view",
+   "p": "Normally the curve sits above spot by about the interest rate, so it says little about direction. Backwardation and lease-rate spikes, as in palladium in January 2020 and London silver in October 2025 (lease rates near 39%), signal scarce metal today. Those are the moments when both metals are hardest to forecast: squeezes show up first as momentum and then as crash risk.",
+   "refs": [
+    "fama1987",
+    "pindyck2001",
+    "koijen2018",
+    "radomski2026"
+   ]
+  },
+  {
+   "h": "Where forecasting pays: volatility and tails",
+   "p": "Volatility clusters and can be forecast; option-implied volatility helps where it exists (Cboe VXSLV for silver, nothing free for palladium). Tails are fat: days beyond four standard deviations are about eighty times as common as a normal curve implies. So the board forecasts a full distribution and is judged by the log score, which punishes a confident miss hardest, and by how often outcomes land inside its ranges.",
+   "refs": [
+    "szakmary2003",
+    "corsi2009",
+    "hansen2005",
+    "gneiting2007a",
+    "diebold1998"
+   ]
+  },
+  {
+   "metals": [
+    "silver"
+   ],
+   "h": "Silver is high-beta gold, more so on the way down",
+   "p": "Since 2000 silver has moved about 1.5 times gold's weekly move, with a correlation near 0.8; about 60% of its weekly variance is shared with gold. In weeks when gold fell the multiple was 1.65, against 1.31 when it rose. Gold does not lead silver at daily or weekly frequency: the two move together, so gold's price today does not forecast silver's tomorrow.",
+   "refs": [
+    "batten2015",
+    "escribano1998",
+    "lucey2006",
+    "baur2014"
+   ]
+  },
+  {
+   "metals": [
+    "palladium"
+   ],
+   "h": "Palladium is a car metal first",
+   "p": "About four fifths of palladium goes into catalytic converters, and Russia mines about 40% of it. Its weekly correlation with gold since 2000 is only 0.40, and over rolling two-year windows it has ranged from about zero to 0.68. From 2016 to 2021 palladium rose 512% while gold rose 63%; from 2022 to 2024 it fell 69% while gold rose 32%. Beyond gold, equities explain most of its moves.",
+   "refs": [
+    "batten2015",
+    "sensoy2013",
+    "nornickel2019"
+   ]
+  },
+  {
+   "metals": [
+    "silver"
+   ],
+   "h": "The gold/silver ratio drifts, and its pull back is slow",
+   "p": "The ratio is about 84 today: high against 1973–2026 (median 64) but ordinary against the last ten years (median 81.5). Estimates of how fast it returns to normal range from a half-life of 14 to 40 months. Betting on that return has failed out of sample about as often as it has worked, so the board shows the ratio as a percentile, never as cheap or dear.",
+   "refs": [
+    "schweikert2018",
+    "baur2020b",
+    "silverinstitute2026"
+   ]
+  },
+  {
+   "h": "Policy moves the metals when it surprises",
+   "p": "Scheduled Fed decisions were priced in: on the 16 FOMC days of 2025–26 the metals moved no more than on other days. The unscheduled nomination of Kevin Warsh as Fed chair on 30 January 2026 coincided with silver's worst day since 1980 (−31%) and a 16% fall in palladium. Across commodities, a surprise tightening of 10 basis points lowers prices by about 0.6% at once, and metals respond more than farm goods.",
+   "refs": [
+    "scrimgeour_2015",
+    "anzuini_lombardi_pagano_2013",
+    "elder_miao_ramchander_2012"
+   ]
+  },
+  {
+   "h": "The dollar matters; real yields less steadily than people think",
+   "p": "Since 2006 a 1% stronger dollar has gone with weekly falls of about 2.6% in silver and 1.6% in palladium. The link to real yields is loose day to day: the 0.88-point rise in the 10-year real yield in 2026 implies a fall of about 2% in silver, against the 36% that happened. The fall was a shift in regime and positioning set off by policy news, not a stable sensitivity at work.",
+   "refs": [
+    "frankel_2014",
+    "anzuini_lombardi_pagano_2013"
+   ]
+  },
+  {
+   "h": "Geopolitics: who is involved matters more than how much is going on",
+   "p": "On average a rise in global geopolitical risk barely moves either metal: since 2000 a one-standard-deviation jump has gone with weekly moves of +0.01% for silver and +0.24% for palladium, against typical weekly swings of about 5%. Wars that run through oil, interest rates and the dollar push both down, as the 2026 Iran war did (silver −19% and palladium −18% in its first month). Trade wars hit them as industrial metals: after the US tariffs of April 2025 silver fell 14% in four sessions, gold 6%. Palladium's own channel is Russian supply: it rose 14% to 22% in the 2014, 2018 and 2022 scares while gold stayed flat, and the premium faded within weeks once metal kept flowing.",
+   "refs": [
+    "caldara_iacoviello_2022",
+    "baur2020",
+    "yilanci_kilci_2021"
+   ]
+  },
+  {
+   "h": "Trend and positioning: real premia, weak in one metal",
+   "p": "Twelve-month trends have tended to continue in all 58 futures markets studied, silver and platinum among them (palladium was not in the sample), but the gain per market is small and partly reverses after a year. Hedgers' buying earns speculators a small premium over the following weeks. The board leans only slightly with the trend, and treats crowded positions as a warning, not a signal to time.",
+   "refs": [
+    "moskowitz2012",
+    "kang2020",
+    "gorton2013"
+   ]
+  },
+  {
+   "h": "Deficits and targets are context, not forecasts",
+   "p": "No study tests whether published supply deficits predict prices. Silver ran five years of deficits while its price rose almost fourfold and then fell by 60%. The board shows bank targets and balances with their sources and dates, but does not score or blend them.",
+   "refs": [
+    "lamprecht2025",
+    "jacks2019"
+   ]
+  },
+  {
+   "h": "Treat AI forecasts as unproven",
+   "p": "In a large forecasting competition the six most accurate methods were statistical, and the best neural network lost to a simple ARIMA. Most machine-learning studies of precious metals compare one model with another, or report price-level errors without the no-change benchmark that would show whether they add anything.",
+   "refs": [
+    "makridakis2018",
+    "pierdzioch2020"
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "working1960",
+   "group": "method",
+   "year": 1960,
+   "authors": "Working, H.",
+   "title": "Note on the correlation of first differences of averages in a random chain",
+   "venue": "Econometrica 28(4), 916-918",
+   "url": "https://api.crossref.org/works/10.2307/1907574",
+   "question": "What happens to the autocorrelation of changes when a random walk is time-averaged?",
+   "finding": "First differences of period averages of a random walk are positively autocorrelated (about 0.25 for fine sampling) even though the underlying series is unpredictable (metadata verified via Crossref; result as known from the paper, full text not opened).",
+   "use": "Many 'predictability' results use monthly-average prices; the boards must forecast and score end-of-day closes, never averages.",
+   "cite": "Working (1960)"
+  },
+  {
+   "id": "fama1987",
+   "group": "commodities",
+   "year": 1987,
+   "authors": "Fama, E. F. and French, K. R.",
+   "title": "Commodity futures prices: Some evidence on forecast power, premiums, and the theory of storage",
+   "venue": "Journal of Business 60(1), 55-73",
+   "url": "https://ideas.repec.org/a/ucp/jnlbus/v60y1987i1p55-73.html",
+   "question": "Do futures-spot spreads reflect storage costs and convenience yields, and do futures prices forecast spot prices?",
+   "finding": "The basis varies with interest rates and seasonal convenience yields, as the theory of storage predicts; futures show forecast power for 10 of 21 commodities and time-varying premiums for five.",
+   "use": "Frames the market yardstick: for metals with large stocks, the basis is mostly the interest rate, so the futures path is carry rather than a view.",
+   "cite": "Fama & French (1987)"
+  },
+  {
+   "id": "diebold1998",
+   "group": "method",
+   "year": 1998,
+   "authors": "Diebold, F. X., Gunther, T. A. and Tay, A. S.",
+   "title": "Evaluating density forecasts with applications to financial risk management",
+   "venue": "International Economic Review 39(4), 863-883",
+   "url": "https://ideas.repec.org/a/ier/iecrev/v39y1998i4p863-83.html",
+   "question": "How can one test whether a sequence of density forecasts is correct?",
+   "finding": "If the forecast densities are correct, their probability integral transforms are i.i.d. uniform; deviations reveal miscalibrated location, spread or tails. Applied to asset returns with time-varying volatility.",
+   "use": "Log the PIT of every settled forecast; with overlapping daily forecasts the PITs are autocorrelated, so judge uniformity and coverage with Newey-West intervals.",
+   "cite": "Diebold et al. (1998)"
+  },
+  {
+   "id": "escribano1998",
+   "group": "gold-link",
+   "year": 1998,
+   "authors": "Alvaro Escribano and Clive W. J. Granger",
+   "title": "Investigating the Relationship between Gold and Silver Prices",
+   "venue": "Journal of Forecasting 17(2), 81-107",
+   "url": "https://econpapers.repec.org/paper/ctewsrepe/4517.htm",
+   "question": "Are gold and silver prices cointegrated, and can error-correction models beat a random walk out of sample?",
+   "finding": "Monthly 1971-1990: cointegration appears mainly during and after the 1979-80 bubble, and the full sample needs intercept dummies. Nonlinear error-correction models beat the random walk out of sample for gold but not for silver. Returns are strongly related at the same time, and all links weaken out of sample, which suggests the markets were separating. Abstract read on the 1995 working-paper page; journal details from Crossref.",
+   "use": "The founding reference for the ratio chart. Its own out-of-sample failure for silver supports keeping ratio reversion out of the main silver forecast.",
+   "metals": [
+    "silver"
+   ],
+   "cite": "Escribano & Granger (1998)"
+  },
+  {
+   "id": "ciner2001",
+   "group": "gold-link",
+   "year": 2001,
+   "authors": "Cetin Ciner",
+   "title": "On the Long Run Relationship between Gold and Silver Prices: A Note",
+   "venue": "Global Finance Journal 12(2), 299-303",
+   "url": "https://api.crossref.org/works/10.1016/s1044-0283(01)00034-5",
+   "question": "Did the stable gold-silver relationship survive the 1990s?",
+   "finding": "On daily Tokyo (TOCOM) futures for 1992-1998 there is no evidence of cointegration. Verified through the Crossref record only; the content is as summarised by Lucey and Tully (2006), and the full text was not opened.",
+   "use": "Shows that calm decades can show no long-run link at all, so ratio bands are context, not targets.",
+   "metals": [
+    "silver"
+   ],
+   "cite": "Ciner (2001)"
+  },
+  {
+   "id": "pindyck2001",
+   "group": "commodities",
+   "year": 2001,
+   "authors": "Pindyck, R. S.",
+   "title": "The dynamics of commodity spot and futures markets: A primer",
+   "venue": "The Energy Journal 22(3), 1-29",
+   "url": "https://api.crossref.org/works/10.5547/issn0195-6574-ej-vol22-no3-1",
+   "question": "How are spot prices, futures prices and inventories jointly determined?",
+   "finding": "Primer on the theory of storage in the tradition of Working, Kaldor and Brennan: the spread between futures and spot equals interest plus storage cost minus a convenience yield that rises when inventories are scarce (metadata verified via Crossref; content summarised from the primer's known argument, full text not opened).",
+   "use": "Explains why palladium can sit in backwardation (thin stocks) while silver, with large above-ground stocks, almost always sits at full carry.",
+   "cite": "Pindyck (2001)"
+  },
+  {
+   "id": "neely2003",
+   "group": "commodities",
+   "year": 2003,
+   "authors": "Neely, C. J.",
+   "title": "Implied volatility from options on gold futures: Do econometric forecasts add value or simply paint the lilly?",
+   "venue": "Federal Reserve Bank of St. Louis Working Paper 2003-018",
+   "url": "https://s3.amazonaws.com/real.stlouisfed.org/wp/2003/2003-018.pdf",
+   "question": "Is gold implied volatility an unbiased and efficient forecast of realised volatility?",
+   "finding": "Gold implied volatility is a biased and overly volatile predictor of realised volatility; econometric forecasts are statistically incremental but add no value in delta-hedging exercises.",
+   "use": "Supports blending implied with realised volatility (half weight) rather than using VXSLV alone.",
+   "cite": "Neely (2003)"
+  },
+  {
+   "id": "szakmary2003",
+   "group": "method",
+   "year": 2003,
+   "authors": "Szakmary, A., Ors, E., Kim, J. K. and Davidson, W. N.",
+   "title": "The predictive power of implied volatility: Evidence from 35 futures markets",
+   "venue": "Journal of Banking & Finance 27(11), 2151-2175",
+   "url": "https://ideas.repec.org/a/eee/jbfina/v27y2003i11p2151-2175.html",
+   "question": "Does option-implied volatility predict realised volatility in futures markets better than historical volatility?",
+   "finding": "In 35 futures options markets on eight exchanges, implied volatility beat historical and GARCH volatility for a large majority of commodities, and historical volatility added no economically significant information. Gold is in the sample (per Neely 2003); whether silver is could not be checked (abstract via https://www.realvol.com/volatilityblog/?p=214).",
+   "use": "Justifies giving VXSLV weight in the silver volatility; its absence for palladium is a genuine handicap.",
+   "cite": "Szakmary et al. (2003)"
+  },
+  {
+   "id": "hansen2005",
+   "group": "method",
+   "year": 2005,
+   "authors": "Hansen, P. R. and Lunde, A.",
+   "title": "A forecast comparison of volatility models: does anything beat a GARCH(1,1)?",
+   "venue": "Journal of Applied Econometrics 20(7), 873-889",
+   "url": "https://ideas.repec.org/a/jae/japmet/v20y2005i7p873-889.html",
+   "question": "Do sophisticated ARCH-type models forecast volatility better than GARCH(1,1)?",
+   "finding": "Across 330 ARCH-type models, nothing beat GARCH(1,1) on DM-dollar exchange-rate data, while for IBM returns models with a leverage effect did better. Data-snooping tests had limited power to separate good from bad models.",
+   "use": "Supports a simple EWMA/GARCH-type filter with reversion for palladium, where no implied volatility exists, and warns against model shopping.",
+   "cite": "Hansen & Lunde (2005)"
+  },
+  {
+   "id": "hillier2006",
+   "group": "gold-link",
+   "year": 2006,
+   "authors": "David Hillier, Paul Draper and Robert Faff",
+   "title": "Do Precious Metals Shine? An Investment Perspective",
+   "venue": "Financial Analysts Journal 62(2), 98-106",
+   "url": "https://ideas.repec.org/a/taf/ufajxx/v62y2006i2p98-106.html",
+   "question": "Do gold, silver and platinum diversify and hedge equity portfolios (daily 1976-2004)?",
+   "finding": "All three have low correlations with the S&P 500 and MSCI EAFE. All show some hedging ability in periods of abnormal stock-market volatility, not necessarily in downturns. The optimal gold weight in international equity portfolios was about 9.5%.",
+   "use": "Context for the silver board's portfolio section; it predates the larger industrial share of silver.",
+   "cite": "Hillier et al. (2006)"
+  },
+  {
+   "id": "lucey2006",
+   "group": "gold-link",
+   "year": 2006,
+   "authors": "Brian M. Lucey and Edel Tully",
+   "title": "The Evolving Relationship between Gold and Silver 1978-2002: Evidence from a Dynamic Cointegration Analysis: A Note",
+   "venue": "Applied Financial Economics Letters 2(1), 47-53",
+   "url": "https://www.tcd.ie/triss/assets/PDFs/iiis/iiisdp55.pdf",
+   "question": "Is the gold-silver link stable once it is estimated recursively rather than once?",
+   "finding": "Weekly cash and futures data, 1978-2002: recursive tests reject no-cointegration throughout the full span. In non-overlapping 52-week windows, however, cointegration is mostly absent except in 1979-82, 1983-84 and 1999-2001. Full-sample correlation was 0.64 (cash) and 0.62 (futures), and rolling correlations were never negative.",
+   "use": "A benchmark for the live correlation tile, and a reason to show coupling as time-varying.",
+   "metals": [
+    "silver"
+   ],
+   "cite": "Lucey & Tully (2006)"
+  },
+  {
+   "id": "gneiting2007a",
+   "group": "method",
+   "year": 2007,
+   "authors": "Gneiting, T. and Raftery, A. E.",
+   "title": "Strictly proper scoring rules, prediction, and estimation",
+   "venue": "Journal of the American Statistical Association 102(477), 359-378",
+   "url": "https://ideas.repec.org/a/bes/jnlasa/v102y2007p359-378.html",
+   "question": "Which scores reward honest probabilistic forecasts, and how do they relate to each other?",
+   "finding": "Defines strict propriety: the expected score is uniquely optimised by reporting one's true predictive distribution. The logarithmic score and the continuous ranked probability score (CRPS) are both strictly proper; the log score is local and punishes tail misses severely, while the CRPS is in the units of the variable.",
+   "use": "Justifies the log score in nats as the boards' primary metric; the CRPS is a sensible robustness check when a single tail day dominates.",
+   "cite": "Gneiting & Raftery (2007)"
+  },
+  {
+   "id": "gneiting2007b",
+   "group": "method",
+   "year": 2007,
+   "authors": "Gneiting, T., Balabdaoui, F. and Raftery, A. E.",
+   "title": "Probabilistic forecasts, calibration and sharpness",
+   "venue": "Journal of the Royal Statistical Society Series B 69(2), 243-268",
+   "url": "https://ideas.repec.org/a/bla/jorssb/v69y2007i2p243-268.html",
+   "question": "How should density forecasts of continuous variables be evaluated?",
+   "finding": "Proposes maximising sharpness subject to calibration and introduces the diagnostic toolkit: PIT histograms, marginal calibration plots, sharpness diagrams and proper scores. Illustrated with wind-speed forecasts.",
+   "use": "The boards should show PIT coverage (50% and 90%) alongside the log score, so a reader can tell whether a forecaster is miscalibrated or merely unlucky.",
+   "cite": "Gneiting et al. (2007)"
+  },
+  {
+   "id": "hammoudeh2008",
+   "group": "gold-link",
+   "year": 2008,
+   "authors": "Shawkat Hammoudeh and Yuan Yuan",
+   "title": "Metal Volatility in Presence of Oil and Interest Rate Shocks",
+   "venue": "Energy Economics 30(2), 606-620",
+   "url": "https://researchdiscovery.drexel.edu/esploro/outputs/journalArticle/Metal-volatility-in-presence-of-oil/991014878299304721",
+   "question": "How persistent is volatility in gold, silver and copper, and how do oil and interest-rate shocks affect it?",
+   "finding": "Gold and silver have about equal volatility persistence, higher than copper's. Only copper shows a leverage effect, consistent with gold and silver as bad-times investments. Monetary tightening (the T-bill rate) and, to a lesser degree, oil shocks dampen precious-metal volatility. The abstract gives no magnitudes.",
+   "use": "Supports borrowing gold's volatility dynamics, such as the half-life, for silver, but not for palladium.",
+   "cite": "Hammoudeh & Yuan (2008)"
+  },
+  {
+   "id": "corsi2009",
+   "group": "method",
+   "year": 2009,
+   "authors": "Corsi, F.",
+   "title": "A simple approximate long-memory model of realized volatility",
+   "venue": "Journal of Financial Econometrics 7(2), 174-196",
+   "url": "https://ideas.repec.org/a/oup/jfinec/v7y2009i2p174-196.html",
+   "question": "Can a simple model reproduce the long memory of volatility?",
+   "finding": "The HAR-RV model regresses future realised volatility on daily, weekly and monthly realised volatility; it is not formally long-memory but reproduces long memory, fat tails and self-similarity, and forecasts well out of sample.",
+   "use": "Basis of challenger 1: a horizon-specific HAR variance replacing the fixed 63-day half-life and 50/50 weights.",
+   "cite": "Corsi (2009)"
+  },
+  {
+   "id": "batten2010",
+   "group": "gold-link",
+   "year": 2010,
+   "authors": "Jonathan A. Batten, Cetin Ciner and Brian M. Lucey",
+   "title": "The Macroeconomic Determinants of Volatility in Precious Metals Markets",
+   "venue": "Resources Policy 35(2), 65-71",
+   "url": "https://ideas.repec.org/a/eee/jrpoli/v35y2010i2p65-71.html",
+   "question": "Do business-cycle, monetary and sentiment variables explain monthly volatility of gold, silver, platinum and palladium?",
+   "finding": "Monetary variables explain gold volatility but not silver's. There is limited evidence that the same macro factors drive all four, but volatility feeds back across the metals, so they are distinct assets rather than one class. No magnitudes in the abstract.",
+   "use": "Do not assume gold's macro drivers carry over one-to-one to silver or palladium volatility.",
+   "cite": "Batten et al. (2010)"
+  },
+  {
+   "id": "baur2010a",
+   "group": "gold-link",
+   "year": 2010,
+   "authors": "Dirk G. Baur and Brian M. Lucey",
+   "title": "Is Gold a Hedge or a Safe Haven? An Analysis of Stocks, Bonds and Gold",
+   "venue": "Financial Review 45(2), 217-229",
+   "url": "https://ideas.repec.org/a/bla/finrev/v45y2010i2p217-229.html",
+   "question": "Is gold uncorrelated with stocks and bonds on average (a hedge) or in crashes (a safe haven)?",
+   "finding": "For the US, UK and Germany, gold is a hedge for stocks on average and a safe haven in extreme stock declines, but the haven property is short-lived. Same id as on the gold board.",
+   "use": "Baseline for the board's crash-day comparison, where gold returns −0.1% against −2.1% for silver and −2.9% for palladium on the worst 1% of S&P days.",
+   "cite": "Baur & Lucey (2010)"
+  },
+  {
+   "id": "baur2010b",
+   "group": "gold-link",
+   "year": 2010,
+   "authors": "Dirk G. Baur and Thomas K. McDermott",
+   "title": "Is Gold a Safe Haven? International Evidence",
+   "venue": "Journal of Banking & Finance 34(8), 1886-1898",
+   "url": "https://ideas.repec.org/a/eee/jbfina/v34y2010i8p1886-1898.html",
+   "question": "Does gold's safe-haven role hold across countries, 1979-2009?",
+   "finding": "Gold is a hedge and safe haven for the US and major European markets, but not for Australia, Canada, Japan or the BRICs. It was a strong haven for most developed markets at the peak of the 2008 crisis. Same id as on the gold board.",
+   "use": "The haven channel is gold's; do not attribute it to silver or palladium by default.",
+   "cite": "Baur & McDermott (2010)"
+  },
+  {
+   "id": "chen2010",
+   "group": "commodities",
+   "year": 2010,
+   "authors": "Chen, Y.-C., Rogoff, K. and Rossi, B.",
+   "title": "Can exchange rates forecast commodity prices?",
+   "venue": "Quarterly Journal of Economics 125(3), 1145-1194",
+   "url": "https://econpapers.repec.org/article/oupqjecon/v_3a125_3ay_3a2010_3ai_3a3_3ap_3a1145-1194..htm",
+   "question": "Do commodity-currency exchange rates (AUD, CAD, NZD, ZAR, CLP) predict world commodity prices?",
+   "finding": "Commodity currencies predict aggregate commodity indices in and out of sample at the quarterly horizon, robust to parameter instability, while the reverse does not hold. The precious-metal exercise (equal-weighted gold, silver and platinum) covers only 2002Q4-2008Q1 (working paper via https://www.rba.gov.au/publications/workshops/research/2008/rossi.pdf).",
+   "use": "A plausible but thinly tested signal for silver; not strong enough to enter the fixed model, at most a context chart.",
+   "cite": "Chen et al. (2010)"
+  },
+  {
+   "id": "sari2010",
+   "group": "gold-link",
+   "year": 2010,
+   "authors": "Ramazan Sari, Shawkat Hammoudeh and Ugur Soytas",
+   "title": "Dynamics of Oil Price, Precious Metal Prices, and Exchange Rate",
+   "venue": "Energy Economics 32(2), 351-362",
+   "url": "https://ideas.repec.org/a/eee/eneeco/v32y2010i2p351-362.html",
+   "question": "How do spot gold, silver, platinum, palladium, oil and the dollar/euro rate co-move and transmit information?",
+   "finding": "Only a weak long-run equilibrium among the variables, but strong short-run feedback: each metal responds significantly but temporarily to shocks in the other metals and the exchange rate. There is some evidence of overreaction in palladium, platinum and the exchange rate.",
+   "use": "Links are short-run and transitory, so they matter for joint scenarios more than for long-horizon means.",
+   "cite": "Sari et al. (2010)"
+  },
+  {
+   "id": "kim_korinek_2011",
+   "group": "policy",
+   "year": 2011,
+   "authors": "Jeonghoi Kim, Jane Korinek",
+   "title": "Export Restrictions on Strategic Raw Materials and Their Impact on Trade and Global Supply",
+   "venue": "Journal of World Trade 45(2): 255-281 (doi:10.54648/trad2011009)",
+   "url": "https://doi.org/10.54648/trad2011009",
+   "question": "How do export restrictions on strategic raw materials affect trade flows and global supply?",
+   "finding": "[finding not verified in this run: metadata via Crossref only]",
+   "use": "Framework for reading China's silver export licensing as a supply-side policy lever.",
+   "cite": "Kim & Korinek (2011)"
+  },
+  {
+   "id": "elder_miao_ramchander_2012",
+   "group": "policy",
+   "year": 2012,
+   "authors": "John Elder, Hong Miao, Sanjay Ramchander",
+   "title": "Impact of macroeconomic news on metal futures",
+   "venue": "Journal of Banking & Finance 36(1): 51-65",
+   "url": "https://ideas.repec.org/a/eee/jbfina/v36y2012i1p51-65.html",
+   "question": "How do gold, silver and copper futures respond intraday to US macro news (2002-2008)?",
+   "finding": "Responses are swift and significant; nonfarm payrolls and durable goods have the largest impact. Better-than-expected news lowers gold and silver and raises copper. Volatility and volume rise on news days.",
+   "use": "Justifies a 'macro news day' flag (payrolls, CPI) next to FOMC days on the silver board, and silver's sign as a monetary, not industrial, asset at high frequency.",
+   "cite": "Elder et al. (2012)"
+  },
+  {
+   "id": "moskowitz2012",
+   "group": "commodities",
+   "year": 2012,
+   "authors": "Moskowitz, T. J., Ooi, Y. H. and Pedersen, L. H.",
+   "title": "Time series momentum",
+   "venue": "Journal of Financial Economics 104(2), 228-250",
+   "url": "https://w4.stern.nyu.edu/facdir/lpederse/papers/TimeSeriesMomentum.pdf",
+   "question": "Does an asset's own past 12-month excess return predict its next return?",
+   "finding": "Positive time-series momentum in all 58 futures and forwards studied (1965/1985-2009), persisting about a year and partly reversing after; per-instrument gross Sharpe ratios of roughly 0 to 1.2 and above 1 for the diversified portfolio. Silver (27% volatility) and platinum are in the sample, palladium is not.",
+   "use": "Supports the sign of the board's small trend tilt; the per-metal effect is too weak to verify on one series (lesson 6).",
+   "cite": "Moskowitz et al. (2012)"
+  },
+  {
+   "id": "anzuini_lombardi_pagano_2013",
+   "group": "policy",
+   "year": 2013,
+   "authors": "Alessio Anzuini, Marco J. Lombardi, Patrizio Pagano",
+   "title": "The Impact of Monetary Policy Shocks on Commodity Prices",
+   "venue": "International Journal of Central Banking 9(3)",
+   "url": "https://ijcb.org/journal/ijcb13q3a4.htm",
+   "question": "Do US monetary policy shocks move commodity prices, in a VAR?",
+   "finding": "Expansionary US monetary shocks raise the broad commodity index and all its components. The effects are significant but 'not overwhelmingly large'.",
+   "use": "Counterweight to the 2026 crash: structural monetary effects are moderate, so large moves need positioning or regime news.",
+   "cite": "Anzuini et al. (2013)"
+  },
+  {
+   "id": "byrne2013",
+   "group": "commodities",
+   "year": 2013,
+   "authors": "Byrne, J. P., Fazio, G. and Fiess, N.",
+   "title": "Primary commodity prices: Co-movements, common factors and fundamentals",
+   "venue": "Journal of Development Economics 101, 16-26",
+   "url": "https://econpapers.repec.org/RePEc:eee:deveco:v:101:y:2013:i:c:p:16-26",
+   "question": "Do commodity prices share a common factor, and what drives it?",
+   "finding": "Nonstationary panel methods find significant co-movement due to a common factor, which a factor-augmented VAR links negatively to real interest rates and uncertainty; demand and supply shocks both raise co-movement.",
+   "use": "Gives the economics behind the common factor (real rates), which the gold board already tracks; useful context for silver's link to gold.",
+   "cite": "Byrne et al. (2013)"
+  },
+  {
+   "id": "gorton2013",
+   "group": "commodities",
+   "year": 2013,
+   "authors": "Gorton, G. B., Hayashi, F. and Rouwenhorst, K. G.",
+   "title": "The fundamentals of commodity futures returns",
+   "venue": "Review of Finance 17(1), 35-105",
+   "url": "https://econpapers.repec.org/RePEc:oup:revfin:v:17:y:2013:i:1:p:35-105",
+   "question": "Do inventories drive commodity futures risk premia?",
+   "finding": "With 31 commodities and inventory data (1971-2010), the convenience yield falls nonlinearly as inventories rise, and the basis, past returns and volatility signal inventory states and risk premia; trader positions do not predict premia.",
+   "use": "Backwardation in palladium is an inventory signal worth showing; CFTC positioning is context, not a predictor.",
+   "cite": "Gorton et al. (2013)"
+  },
+  {
+   "id": "sensoy2013",
+   "group": "gold-link",
+   "year": 2013,
+   "authors": "Ahmet Sensoy",
+   "title": "Dynamic Relationship between Precious Metals",
+   "venue": "Resources Policy 38(4), 504-511",
+   "url": "https://ideas.repec.org/a/eee/jrpoli/v38y2013i4p504-511.html",
+   "question": "How did volatility levels and dynamic correlations among the four metals change in 1999-2013?",
+   "finding": "Correlations rose strongly over the decade (convergence toward one asset class). The 2008 crisis raised palladium and platinum volatility but not that of gold or silver. Volatility-shift contagion runs one way: gold to all others, silver to platinum and palladium, never back.",
+   "use": "Gold and silver volatility are the inputs to watch; palladium's own volatility must be modelled separately.",
+   "cite": "Sensoy (2013)"
+  },
+  {
+   "id": "baur2014",
+   "group": "gold-link",
+   "year": 2014,
+   "authors": "Dirk G. Baur and Duy Tran",
+   "title": "The Long-Run Relationship of Gold and Silver and the Influence of Bubbles and Financial Crises",
+   "venue": "Empirical Economics 47(4), 1525-1541",
+   "url": "https://ideas.repec.org/a/spr/empeco/v47y2014i4p1525-1541.html",
+   "question": "Does the Escribano-Granger result hold over 1970-2011, and what role do bubbles and crises play?",
+   "finding": "Clear evidence of cointegration over 1970-2011, with gold prices driving the relationship. The results are shaped by bubble-like episodes and financial crises.",
+   "use": "Gold leads the long-run adjustment, so the ratio says more about silver's relative path than about gold's.",
+   "metals": [
+    "silver"
+   ],
+   "cite": "Baur & Tran (2014)"
+  },
+  {
+   "id": "chinn2014",
+   "group": "commodities",
+   "year": 2014,
+   "authors": "Chinn, M. D. and Coibion, O.",
+   "title": "The predictive content of commodity futures",
+   "venue": "Journal of Futures Markets 34(7), 607-636",
+   "url": "https://users.ssc.wisc.edu/~mchinn/chinn_coibion_JFM2014.pdf",
+   "question": "Are futures prices unbiased and accurate predictors of later spot prices across commodity groups?",
+   "finding": "Precious and base metals fail most unbiasedness tests; for silver the basis slope is about -1.1 to -1.4 with R-squared of 0-4%, and futures RMSE is about 1.00-1.03 times a random walk at 3-12 months (1990-2012), while ARIMA models are 1.4-1.6 times worse. Predictive content of futures declined after the early 2000s.",
+   "use": "Do not present the silver or palladium futures curve as a forecast; it is a yardstick.",
+   "cite": "Chinn & Coibion (2014)"
+  },
+  {
+   "id": "frankel_2014",
+   "group": "policy",
+   "year": 2014,
+   "authors": "Jeffrey A. Frankel",
+   "title": "Effects of speculation and interest rates in a 'carry trade' model of commodity prices",
+   "venue": "Journal of International Money and Finance 42: 88-112 (doi:10.1016/j.jimonfin.2013.08.006)",
+   "url": "https://doi.org/10.1016/j.jimonfin.2013.08.006",
+   "question": "Do real interest rates affect commodity prices through inventory carry and speculation?",
+   "finding": "Real interest rates are negatively related to real commodity prices via the carry/inventory channel. [finding not verified in this run: metadata via Crossref only]",
+   "use": "Theory for the real-rate channel; contrast with the near-zero 2025-26 daily real-yield betas estimated here.",
+   "cite": "Frankel (2014)"
+  },
+  {
+   "id": "gargano2014",
+   "group": "commodities",
+   "year": 2014,
+   "authors": "Gargano, A. and Timmermann, A.",
+   "title": "Forecasting commodity price indexes using macroeconomic and financial predictors",
+   "venue": "International Journal of Forecasting 30(3), 825-843",
+   "url": "https://econpapers.repec.org/RePEc:eee:intfor:v:30:y:2014:i:3:p:825-843",
+   "question": "Do macro and financial variables predict commodity spot price indexes out of sample, 1947-2010?",
+   "finding": "Monthly out-of-sample R-squared from the lagged return is 5.2% (all commodities), 7.2% (CRB metals: copper, lead and steel scrap, tin, zinc) and 9.1% (industrials); macro predictors reach 10-20% at the annual horizon, and predictability is strongest in recessions (working paper via https://www.frbsf.org/timmermann.pdf).",
+   "use": "These indexes contain no precious metals and include stale scrap quotes; do not transfer the R-squared values to silver or palladium futures.",
+   "cite": "Gargano & Timmermann (2014)"
+  },
+  {
+   "id": "szymanowska2014",
+   "group": "commodities",
+   "year": 2014,
+   "authors": "Szymanowska, M., de Roon, F., Nijman, T. and van den Goorbergh, R.",
+   "title": "An anatomy of commodity futures risk premia",
+   "venue": "Journal of Finance 69(1), 453-482",
+   "url": "https://ideas.repec.org/a/bla/jfinan/v69y2014i1p453-482.html",
+   "question": "What are the spot and term premia in commodity futures, and which factors explain them?",
+   "finding": "Sorting on basis, momentum, volatility, inflation, hedging pressure and liquidity yields spot premia of 5-14% a year and term premia of 1-3% a year; one basis-sorted factor explains the cross-section of spot premia.",
+   "use": "Premia are cross-sectional and modest; they do not translate into a reliable drift for one metal.",
+   "cite": "Szymanowska et al. (2014)"
+  },
+  {
+   "id": "westwong2014",
+   "group": "commodities",
+   "year": 2014,
+   "authors": "West, K. D. and Wong, K.-F.",
+   "title": "A factor model for co-movements of commodity prices",
+   "venue": "Journal of International Money and Finance 42, 289-309",
+   "url": "https://econpapers.repec.org/RePEc:eee:jimfin:v:42:y:2014:i:c:p:289-309",
+   "question": "Does reversion toward common factors help forecast real commodity prices?",
+   "finding": "Prices revert slowly toward the common factor; the factor model beats no change mainly at 12 months and is comparable at 3 months. It works best for energy and worst for metals; the first factor explains 71-81% of the panel's variance (CFA digest at https://rpc.cfainstitute.org/research/cfa-digest/2014/07/a-factor-model-for-co-movements-of-commodity-prices-digest-summary).",
+   "use": "Metals are the weakest case for factor-based drift; no factor drift for the boards.",
+   "cite": "West & Wong (2014)"
+  },
+  {
+   "id": "batten2015",
+   "group": "gold-link",
+   "year": 2015,
+   "authors": "Jonathan A. Batten, Cetin Ciner and Brian M. Lucey",
+   "title": "Which Precious Metals Spill Over on Which, When and Why? Some Evidence",
+   "venue": "Applied Economics Letters 22(6), 466-473",
+   "url": "https://www.tcd.ie/triss/assets/PDFs/iiis/iiisdp460.pdf",
+   "question": "How integrated are the four precious-metal markets in returns and volatility (Diebold-Yilmaz)?",
+   "finding": "Weekly NYMEX futures: the total return spillover index is 43% and the volatility index 18%. Gold explains 27.7% of silver's forecast-error variance and silver 27.5% of gold's. Platinum and palladium are 'much more disconnected'. Integration was low in 1998-2005 and rose afterwards; palladium was a net transmitter in 2008-10. Read as IIIS DP 460; the journal version was checked on IDEAS.",
+   "use": "Treat silver as part of gold's block and palladium as a separate market on the board.",
+   "cite": "Batten et al. (2015)"
+  },
+  {
+   "id": "lucey2015",
+   "group": "gold-link",
+   "year": 2015,
+   "authors": "Brian M. Lucey and Sile Li",
+   "title": "What Precious Metals Act as Safe Havens, and When? Some US Evidence",
+   "venue": "Applied Economics Letters 22(1), 35-45",
+   "url": "https://ideas.repec.org/a/taf/apeclt/v22y2015i1p35-45.html",
+   "question": "Which of gold, silver, platinum and palladium act as safe havens for US stocks, and in which periods?",
+   "finding": "Haven status is time-varying. In some periods silver, platinum and palladium act as safe havens when gold does not, and gold is not always the strongest.",
+   "use": "If the boards show a haven indicator, it must be rolling, not a fixed label.",
+   "cite": "Lucey & Li (2015)"
+  },
+  {
+   "id": "scrimgeour_2015",
+   "group": "policy",
+   "year": 2015,
+   "authors": "Dean Scrimgeour",
+   "title": "Commodity Price Responses to Monetary Policy Surprises",
+   "venue": "American Journal of Agricultural Economics 97(1): 88-102",
+   "url": "https://econpapers.repec.org/RePEc:oup:ajagec:v:97:y:2015:i:1:p:88-102.",
+   "question": "How do commodity prices respond to US monetary policy surprises identified from high-frequency futures data?",
+   "finding": "A 10bp surprise rate increase lowers commodity prices by about 0.6% immediately. Metals respond more than agricultural commodities. The 12-month response is about five times larger than in a standard VAR.",
+   "use": "Prior for the Fed-surprise elasticity on the silver board. Calibrate against own FOMC-day and Warsh-day moves; silver's dollar beta of about -2 suggests a larger-than-index response.",
+   "cite": "Scrimgeour (2015)"
+  },
+  {
+   "id": "mukherjee_mukherjee_das_2017",
+   "group": "policy",
+   "year": 2017,
+   "authors": "Paramita Mukherjee, Vivekananda Mukherjee, Debojyoti Das",
+   "title": "Estimating elasticity of import demand for gold in India",
+   "venue": "Resources Policy 51: 183-193 (doi:10.1016/j.resourpol.2016.12.007)",
+   "url": "https://ideas.repec.org/a/eee/jrpoli/v51y2017icp183-193.html",
+   "question": "How price- and tariff-elastic is India's import demand for gold bars, unwrought gold and jewellery?",
+   "finding": "Bar import demand is price-inelastic in the short and long run. Tariff increases would not substantially reduce imports of unwrought gold. Jewellery responds more in the long run.",
+   "use": "Analogue prior for India's 2026 silver duty: expect leakage (smuggling, recycling, timing) rather than a lasting one-for-one fall in silver consumption.",
+   "metals": [
+    "silver"
+   ],
+   "cite": "Mukherjee et al. (2017)"
+  },
+  {
+   "id": "koijen2018",
+   "group": "commodities",
+   "year": 2018,
+   "authors": "Koijen, R. S. J., Moskowitz, T. J., Pedersen, L. H. and Vrugt, E. B.",
+   "title": "Carry",
+   "venue": "Journal of Financial Economics 127(2), 197-225",
+   "url": "https://research-api.cbs.dk/ws/files/57294842/lasse_heje_pedersen_et_al_carry_acceptedmanuscript.pdf",
+   "question": "Does carry (expected return if prices do not change) predict returns across asset classes?",
+   "finding": "Commodity carry strategies earned 11.2% a year with 18.8% volatility (Sharpe 0.60). For silver the annualised carry averaged -6.1% with a standard deviation of 1.8 points, and for gold -5.3% with 1.1 points, from 1980.",
+   "use": "Silver's carry hardly varies, so the futures drift adds almost nothing to a T-bill drift; palladium's carry varies more because of backwardation episodes.",
+   "cite": "Koijen et al. (2018)"
+  },
+  {
+   "id": "makridakis2018",
+   "group": "method",
+   "year": 2018,
+   "authors": "Makridakis, S., Spiliotis, E. and Assimakopoulos, V.",
+   "title": "Statistical and Machine Learning forecasting methods: Concerns and ways forward",
+   "venue": "PLoS ONE 13(3), e0194889",
+   "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0194889",
+   "question": "Do machine-learning methods forecast better than statistical ones?",
+   "finding": "On 1,045 monthly M3 series, the six most accurate methods were statistical; the best ML method (MLP) had post-sample sMAPE of 8.39% against 7.19% for ARIMA and was barely better than a seasonal random walk. Better in-sample fit did not translate into better out-of-sample accuracy.",
+   "use": "Default scepticism toward 'AI' price forecasts; any ML challenger would need a random-walk yardstick and a live, untuned record.",
+   "cite": "Makridakis et al. (2018)"
+  },
+  {
+   "id": "schweikert2018",
+   "group": "gold-link",
+   "year": 2018,
+   "authors": "Karsten Schweikert",
+   "title": "Are Gold and Silver Cointegrated? New Evidence from Quantile Cointegrating Regressions",
+   "venue": "Journal of Banking & Finance 88, 44-51",
+   "url": "https://karstenschweikert.github.io/qcoint/qcoint_20171121_preprint.pdf",
+   "question": "Is there a nonlinear, state-dependent long-run relation when linear tests fail?",
+   "finding": "On monthly spot data for 1971-2017 and daily data for 1980-2017, linear cointegration is not detected, but quantile cointegration is. Strong comovement appears only in stress and bubble episodes. The author warns that gold-silver spread trading on a constant coefficient 'would be very risky' and that the estimates cannot directly be used for forecasting.",
+   "use": "The strongest argument against putting a fixed ratio target into the forecast.",
+   "metals": [
+    "silver"
+   ],
+   "cite": "Schweikert (2018)"
+  },
+  {
+   "id": "bouoiyour_et_al_2019",
+   "group": "geopolitics",
+   "year": 2019,
+   "authors": "Jamal Bouoiyour, Refk Selmi, Shawkat Hammoudeh, Mark E. Wohar",
+   "title": "What are the categories of geopolitical risks that could drive oil prices higher? Acts or threats?",
+   "venue": "Energy Economics 84, 104523",
+   "url": "https://ideas.repec.org/a/eee/eneeco/v84y2019ics0140988319303184.html",
+   "question": "Do geopolitical acts or threats drive oil prices?",
+   "finding": "Acts have a strong positive effect on oil prices; threats have a moderate or no significant effect.",
+   "use": "Explains the oil channel that hit silver and palladium in 2026: acts raise oil, oil raises rate expectations and the dollar, and the metals fall.",
+   "cite": "Bouoiyour et al. (2019)"
+  },
+  {
+   "id": "huang2019",
+   "group": "gold-link",
+   "year": 2019,
+   "authors": "Darien Huang and Mete Kilic",
+   "title": "Gold, Platinum, and Expected Stock Returns",
+   "venue": "Journal of Financial Economics 132(3), 50-75",
+   "url": "https://ideas.repec.org/a/eee/jfinec/v132y2019i3p50-75.html",
+   "question": "Does the gold-to-platinum price ratio measure economic tail risk?",
+   "finding": "The gold/platinum ratio proxies a persistent risk state variable. It predicts stock returns and correlates with option-implied tail risk. Gold falls in recessions, but by less than platinum. Same id as on the gold board.",
+   "use": "Read precious-metal ratios as risk gauges rather than as mispricings; it motivates showing Gold/Pd and Pt/Pd as macro-versus-industry gauges.",
+   "metals": [
+    "palladium"
+   ],
+   "cite": "Huang & Kilic (2019)"
+  },
+  {
+   "id": "jacks2019",
+   "group": "silver",
+   "year": 2019,
+   "authors": "Jacks, D. S.",
+   "title": "From boom to bust: A typology of real commodity prices in the long run",
+   "venue": "Cliometrica 13(2), 201-220",
+   "url": "https://ideas.repec.org/a/spr/cliomt/v13y2019i2d10.1007_s11698-018-0173-5.html",
+   "question": "How do long-run trends, medium-run cycles and boom/bust episodes make up real commodity prices?",
+   "finding": "Real prices show modest long-run trends, decades-long super-cycles and frequent booms and busts. Silver had a 1970s boom peaking about 500% above trend and busts of 38% (1962-71) and 58% (1997-2005), and excluding boom/bust periods cuts its volatility to 40% of the actual level, the lowest share of 30 commodities (working paper via https://cbe.anu.edu.au/researchpapers/CEH/WP201303.pdf).",
+   "use": "Silver's risk is episodic, which argues for heavy tails at the one-year horizon (challenger 2).",
+   "metals": [
+    "silver"
+   ],
+   "cite": "Jacks (2019)"
+  },
+  {
+   "id": "liu2019",
+   "group": "gold-link",
+   "year": 2019,
+   "authors": "Guo-Dong Liu and Chi-Wei Su",
+   "title": "The Dynamic Causality between Gold and Silver Prices in China Market: A Rolling Window Bootstrap Approach",
+   "venue": "Finance Research Letters 28, 101-106",
+   "url": "https://ideas.repec.org/a/eee/finlet/v28y2019icp101-106.html",
+   "question": "Does gold Granger-cause silver in China (2006-2017), and is the effect stable?",
+   "finding": "Gold causes silver in several sub-periods, with both positive and negative effects; silver never causes gold. The full-sample relation is unstable because of structural changes.",
+   "use": "In-sample, time-varying causality is no basis for a lead-lag term. Our own daily and weekly tests show none (R² below 0.3%).",
+   "metals": [
+    "silver"
+   ],
+   "cite": "Liu & Su (2019)"
+  },
+  {
+   "id": "nornickel2019",
+   "group": "palladium",
+   "year": 2019,
+   "authors": "Nornickel",
+   "title": "Commodity market overview: Palladium (Annual Report 2019)",
+   "venue": "Nornickel Annual Report 2019",
+   "url": "https://ar2019.nornickel.ru/en/commodity-market-overview/palladium.html",
+   "question": "What was the 2019 palladium balance and why did prices rise?",
+   "finding": "Industrial consumption reached a record 357 t, of which autocatalysts 294 t (about 82%); primary refined output was 220 t plus 109 t recycling; the market deficit was 24 t as government reserves and ETF holdings (22 t, lowest since 2008) dwindled. The average price rose 49% to $1,538 and the market shifted into backwardation in Q4.",
+   "use": "Shows palladium's concentration in car catalysts and the thinness of its stocks, which is why backwardation and squeezes recur there and why the producer's balance is context, not a forecast.",
+   "metals": [
+    "palladium"
+   ],
+   "cite": "Nornickel (2019)"
+  },
+  {
+   "id": "smales_lucey_2019",
+   "group": "policy",
+   "year": 2019,
+   "authors": "Lee A. Smales, Brian M. Lucey",
+   "title": "The influence of investor sentiment on the monetary policy announcement liquidity response in precious metal markets",
+   "venue": "Journal of International Financial Markets, Institutions and Money 60: 19-38 (doi:10.1016/j.intfin.2018.12.003)",
+   "url": "https://doi.org/10.1016/j.intfin.2018.12.003",
+   "question": "How does liquidity in precious-metal futures respond to monetary policy announcements, and does investor sentiment condition it?",
+   "finding": "[finding not verified in this run: metadata via Crossref only]",
+   "use": "Possible reference for FOMC-day liquidity and volatility flags on both boards, if the abstract confirms coverage of silver and palladium.",
+   "cite": "Smales & Lucey (2019)"
+  },
+  {
+   "id": "baur2020",
+   "group": "gold-link",
+   "year": 2020,
+   "authors": "Dirk G. Baur and Lee A. Smales",
+   "title": "Hedging Geopolitical Risk with Precious Metals",
+   "venue": "Journal of Banking & Finance 117, 105823",
+   "url": "https://ideas.repec.org/a/eee/jbfina/v117y2020ics037842662030090x.html",
+   "question": "Do precious metals hedge geopolitical risk, and which ones act as havens in extremes?",
+   "finding": "Precious metals hedge geopolitical risk, especially threats rather than acts, while stocks and bonds fall. In extreme geopolitical risk only gold and silver show consistent safe-haven properties. Same id as on the gold board.",
+   "use": "The geopolitical driver belongs on the silver board (weaker than for gold) but not on the palladium board. The 2026 Iran war shows that a rate and dollar shock can override it.",
+   "cite": "Baur & Smales (2020)"
+  },
+  {
+   "id": "baur2020b",
+   "group": "gold-link",
+   "year": 2020,
+   "authors": "Dirk G. Baur, Joscha Beckmann and Robert L. Czudaj",
+   "title": "The Relative Valuation of Gold",
+   "venue": "Macroeconomic Dynamics 24(6), 1346-1391",
+   "url": "https://www.tu-chemnitz.de/wirtschaft/vwl1/RePEc/download/tch/wpaper/CEP005_relative_valuation_gold.pdf",
+   "question": "Are gold price ratios (to silver, CPI, oil, stocks) mean-reverting, and what drives them?",
+   "finding": "In their sample the gold/silver ratio had a mean of 50.3 and a standard deviation of 19.6. A Perron-type test can hardly reject a unit root in it, though the statistic is near the 10% critical value. In Jan 2015 the ratio was 50% above its full-sample mean but only 1% above its 5-year mean. Uncertainty lowers the gold/silver ratio. Read as the 2017 working paper; journal details from Crossref. The id is baur2020b because the gold board uses baur2020 for Baur and Smales.",
+   "use": "Justifies printing both a long-run and a 10-year reference on the ratio chart.",
+   "metals": [
+    "silver"
+   ],
+   "cite": "Baur et al. (2020)"
+  },
+  {
+   "id": "gkillas_gupta_pierdzioch_2020",
+   "group": "geopolitics",
+   "year": 2020,
+   "authors": "Konstantinos Gkillas, Rangan Gupta, Christian Pierdzioch",
+   "title": "Forecasting realized gold volatility: Is there a role of geopolitical risks?",
+   "venue": "Finance Research Letters 35, 101280",
+   "url": "https://ideas.repec.org/a/eee/finlet/v35y2020ics154461231930529x.html",
+   "question": "Do GPR, acts and threats predict realized gold volatility once policy uncertainty is controlled for?",
+   "finding": "With quantile HAR-RV models and an EPU control, the GPR components have predictive power for realized volatility, mainly at longer horizons and under asymmetric loss.",
+   "use": "Gold precedent for a volatility, not price, role of GPR; carry over to silver with caution.",
+   "cite": "Gkillas et al. (2020)"
+  },
+  {
+   "id": "kang2020",
+   "group": "commodities",
+   "year": 2020,
+   "authors": "Kang, W., Rouwenhorst, K. G. and Tang, K.",
+   "title": "A tale of two premiums: The role of hedgers and speculators in commodity futures markets",
+   "venue": "Journal of Finance 75(1), 377-417",
+   "url": "https://ideas.repec.org/a/bla/jfinan/v75y2020i1p377-417.html",
+   "question": "How do hedgers' and speculators' positions relate to futures returns?",
+   "finding": "Short-term position changes reflect speculators' liquidity demand and long-term ones hedgers' insurance demand, with opposite effects on returns; commodities hedgers bought earned 0.67% more over the next four weeks (about 9% a year) across 26 commodities including gold, silver, platinum and palladium, 1994-2014 (working paper via https://www7.uc.cl/economia/finance_uc/docs/conferences/11th/Rouwenhorst-Tale of two premiums.pdf).",
+   "use": "Weekly COT changes, if shown, should be read contrarian at short horizons; this does not enter the fixed model.",
+   "cite": "Kang et al. (2020)"
+  },
+  {
+   "id": "pierdzioch2020",
+   "group": "palladium",
+   "year": 2020,
+   "authors": "Pierdzioch, C. and Risse, M.",
+   "title": "Forecasting precious metal returns with multivariate random forests",
+   "venue": "Empirical Economics 58(3), 1167-1184",
+   "url": "https://ideas.repec.org/a/spr/empeco/v58y2020i3d10.1007_s00181-018-1558-9.html",
+   "question": "Do multivariate random forests forecast gold, silver, platinum and palladium returns better than univariate ones?",
+   "finding": "Multivariate random-forest forecasts are more accurate than univariate random-forest forecasts under univariate and multivariate criteria. The abstract reports no magnitudes and no comparison with a random walk.",
+   "use": "Example of ML evidence that compares ML with ML; it gives no grounds to replace a random-walk location for palladium.",
+   "metals": [
+    "palladium"
+   ],
+   "cite": "Pierdzioch & Risse (2020)"
+  },
+  {
+   "id": "kwas2021",
+   "group": "commodities",
+   "year": 2021,
+   "authors": "Kwas, M. and Rubaszek, M.",
+   "title": "Forecasting commodity prices: Looking for a benchmark",
+   "venue": "Forecasting 3(2), 447-459",
+   "url": "https://www.mdpi.com/2571-9394/3/2/27",
+   "question": "Is the no-change forecast the right benchmark for commodity prices?",
+   "finding": "For silver, futures-based forecasts have RMSE ratios to the random walk of 0.998, 0.994 and 0.975 at 1, 3 and 12 months (2000-2021, none significant); local projections of the real price reach 0.98 at 12, 0.92 at 24, 0.88 at 36 and 0.79 at 60 months. Gold futures reach 0.87 at 12 months because gold rose while the curve was in contango.",
+   "use": "Random walk plus futures are the right yardsticks at 1 week to 1 year; real-price mean reversion only pays beyond the boards' horizons.",
+   "cite": "Kwas & Rubaszek (2021)"
+  },
+  {
+   "id": "yilanci_kilci_2021",
+   "group": "geopolitics",
+   "year": 2021,
+   "authors": "Veli Yilanci, Esra N. Kilci",
+   "title": "The role of economic policy uncertainty and geopolitical risk in predicting prices of precious metals: Evidence from a time-varying bootstrap causality test",
+   "venue": "Resources Policy 72, 102039",
+   "url": "https://ideas.repec.org/a/eee/jrpoli/v72y2021ics0301420721000568.html",
+   "question": "Do GPR and EPU Granger-cause precious metal prices, and is the link stable?",
+   "finding": "Monthly 1995-2020: over the full sample, no causality from GPR to precious metal prices; EPU causes all prices except gold. Time-varying tests show causality only in some periods.",
+   "use": "Counsels against using GPR as a forecasting signal; consistent with own weekly betas near zero.",
+   "cite": "Yilanci & Kilci (2021)"
+  },
+  {
+   "id": "zhang_et_al_2021_pv_silver",
+   "group": "policy",
+   "year": 2021,
+   "authors": "Yuchao Zhang, Moonyong Kim, Li Wang, Pierre Verlinden, Brett Hallam",
+   "title": "Design considerations for multi-terawatt scale manufacturing of existing and future photovoltaic technologies: challenges and opportunities related to silver, indium and bismuth consumption",
+   "venue": "Energy & Environmental Science 14: 5587-5610 (doi:10.1039/d1ee01814k)",
+   "url": "https://pubs.rsc.org/en/content/articlelanding/2021/ee/d1ee01814k",
+   "question": "Can PV scale to multi-TW a year at current silver loadings?",
+   "finding": "If PV may use 20% of 2019 silver supply, silver limits PERC to about 377 GW/yr and TOPCon to about 227 GW/yr. Reducing silver (better printing, copper plating) is a prerequisite for TW-scale PV. [finding from abstract via search; page not opened]",
+   "use": "Explains why solar-policy demand shocks are dampened by thrifting. Use with installation data (GW) times loading (mg/W) for the PV-silver nowcast.",
+   "metals": [
+    "silver"
+   ],
+   "cite": "Zhang et al. (2021)"
+  },
+  {
+   "id": "alomari2022",
+   "group": "gold-link",
+   "year": 2022,
+   "authors": "Mohammad Alomari, Walid Mensi, Xuan Vinh Vo and Sang Hoon Kang",
+   "title": "Extreme Return Spillovers and Connectedness between Crude Oil and Precious Metals Futures Markets: Implications for Portfolio Management",
+   "venue": "Resources Policy 79, 103113",
+   "url": "https://ideas.repec.org/a/eee/jrpoli/v79y2022ics0301420722005566.html",
+   "question": "How do return spillovers among oil and gold, silver, platinum and palladium futures differ across quantiles?",
+   "finding": "Oil and palladium are net receivers of spillovers in most quantiles; gold, silver and platinum are net contributors. Spillovers are larger in extreme quantiles, and oil drives palladium and platinum in extreme oil upswings.",
+   "use": "Palladium takes shocks rather than setting them, so gold or oil moves are context for it, not forecasts.",
+   "cite": "Alomari et al. (2022)"
+  },
+  {
+   "id": "bedowska_sojka_demir_zaremba_2022",
+   "group": "geopolitics",
+   "year": 2022,
+   "authors": "Barbara Bedowska-Sojka, Ender Demir, Adam Zaremba",
+   "title": "Hedging Geopolitical Risks with Different Asset Classes: A Focus on the Russian Invasion of Ukraine",
+   "venue": "Finance Research Letters 50, 103192",
+   "url": "https://ideas.repec.org/a/eee/finlet/v50y2022ics1544612322003981.html",
+   "question": "Which asset classes hedged geopolitical risk around the 2022 invasion?",
+   "finding": "Wavelet coherence: asset classes differ in sensitivity by size and timescale. Green bonds, gold, silver, the Swiss franc and real estate were the most resistant to GPR swings.",
+   "use": "Event evidence that silver kept haven-like behaviour in 2022 (consistent with own correlation of 0.91 with gold).",
+   "cite": "Bedowska-Sojka et al. (2022)"
+  },
+  {
+   "id": "caldara_iacoviello_2022",
+   "group": "geopolitics",
+   "year": 2022,
+   "authors": "Dario Caldara, Matteo Iacoviello",
+   "title": "Measuring Geopolitical Risk",
+   "venue": "American Economic Review 112(4), 1194-1225",
+   "url": "https://www.matteoiacoviello.com/gpr.htm",
+   "question": "Can geopolitical risk be measured from newspaper text, and does it matter for the economy?",
+   "finding": "The GPR index (share of articles on adverse geopolitical events in 10 newspapers since 1985, 3 since 1900) spikes in wars and after 9/11. Higher GPR foreshadows lower investment, stock prices and employment, and raises the probability of economic disasters. It splits into threats (categories 1-5) and acts (6-8) and comes with 44 country indices.",
+   "use": "The board's core risk series: daily GPRD with threats and acts split; monthly country indices for Russia, South Africa, Mexico, Peru and China. DOI 10.1257/aer.20191823.",
+   "cite": "Caldara & Iacoviello (2022)"
+  },
+  {
+   "id": "cheng_zhang_cao_2022",
+   "group": "geopolitics",
+   "year": 2022,
+   "authors": "Sheng Cheng, Zongyou Zhang, Yan Cao",
+   "title": "Can precious metals hedge geopolitical risk? Fresh sight using wavelet coherence analysis",
+   "venue": "Resources Policy 79, 102972",
+   "url": "https://ideas.repec.org/a/eee/jrpoli/v79y2022ics0301420722004159.html",
+   "question": "Do gold, silver, platinum and palladium hedge GPR at different horizons, and is the link asymmetric?",
+   "finding": "Gold and silver hedge GPR at short and medium horizons. The relation is asymmetric between rising and falling GPR, all four metals hedge at medium horizons, and gold and silver lead GPR changes.",
+   "use": "Warns that the GPR link depends on horizon; supports showing GPR as context at weekly and monthly frequency rather than as a daily signal.",
+   "cite": "Cheng et al. (2022)"
+  },
+  {
+   "id": "dellechiaie2022",
+   "group": "commodities",
+   "year": 2022,
+   "authors": "Delle Chiaie, S., Ferrara, L. and Giannone, D.",
+   "title": "Common factors of commodity prices",
+   "venue": "Journal of Applied Econometrics 37(3), 461-476",
+   "url": "https://econpapers.repec.org/RePEc:wly:japmet:v:37:y:2022:i:3:p:461-476",
+   "question": "How much of commodity price variation is global, and does a factor model forecast?",
+   "finding": "In 52 IMF commodity prices (1980-2015, no precious metals), the global factor's share of metals variance rose to about 60% after 2003 and of the IMF index from under 10% to 60%; 1-month MSFE falls 12-19% versus a constant-growth benchmark, but there is no gain at 12 months (working paper via https://ecb.europa.eu/pub/pdf/scpwps/ecb.wp2112.bg.pdf).",
+   "use": "Short-horizon gains on monthly-average IMF prices partly reflect averaging (Working 1960); no transfer to daily metal closes.",
+   "cite": "Delle Chiaie et al. (2022)"
+  },
+  {
+   "id": "umar_riaz_yousaf_2022",
+   "group": "policy",
+   "year": 2022,
+   "authors": "Muhammad Umar, Yasir Riaz, Imran Yousaf",
+   "title": "Impact of Russian-Ukraine war on clean energy, conventional energy, and metal markets: Evidence from event study approach",
+   "venue": "Resources Policy 79: 102966 (doi:10.1016/j.resourpol.2022.102966)",
+   "url": "https://digitalcommons.kean.edu/keanpublications/501",
+   "question": "What abnormal returns did the 2022 invasion produce across energy and metal markets?",
+   "finding": "Few metals show large abnormal returns on the event day, but the war significantly affected gold, platinum, palladium and nickel over the event window.",
+   "use": "Method template and prior for the palladium board's Russia-sanctions events (expect multi-day rather than same-day effects).",
+   "cite": "Umar et al. (2022)"
+  },
+  {
+   "id": "aloui_et_al_2023",
+   "group": "geopolitics",
+   "year": 2023,
+   "authors": "Donia Aloui, Ramzi Benkraiem, Khaled Guesmi, Hela Mzoughi",
+   "title": "Managing natural resource prices in a geopolitical risk environment",
+   "venue": "Resources Policy 83, 103628",
+   "url": "https://ideas.repec.org/a/eee/jrpoli/v83y2023ics0301420723003392.html",
+   "question": "How do oil, coal, copper and zinc respond to geopolitical events and GPR shocks (2005-2022)?",
+   "finding": "The Russia-Ukraine war had significant effects on energy markets. Copper and zinc show a non-linear, negative and weak relation with GPR.",
+   "use": "Relevant to silver as a by-product of copper and zinc: GPR shocks that hit base metals feed into silver supply and demand only weakly.",
+   "cite": "Aloui et al. (2023)"
+  },
+  {
+   "id": "lu_et_al_2023",
+   "group": "geopolitics",
+   "year": 2023,
+   "authors": "Chengwu Lu, Muhammad Wasif Zafar, Emrah I. Cevik, Mehmet Akif Destek, Mehmet Fatih Bugan",
+   "title": "Time and quantile domain connectedness between the geopolitical risk of China and precious metals markets",
+   "venue": "Resources Policy 85(A), 103721",
+   "url": "https://ideas.repec.org/a/eee/jrpoli/v85y2023ipas0301420723004324.html",
+   "question": "Does China's country-specific GPR spill over to gold, silver, palladium and platinum prices?",
+   "finding": "Monthly data 1990-2022, time-varying quantile connectedness: precious metals receive spillovers from China's GPR, especially in high-tension periods such as the 1999 embassy bombing, 9/11, the US-China trade war and Covid-19.",
+   "use": "Justifies tracking country GPR (China for silver demand and supply; Russia and South Africa for palladium) next to the global index.",
+   "cite": "Lu et al. (2023)"
+  },
+  {
+   "id": "gupta_karmakar_pierdzioch_2024",
+   "group": "geopolitics",
+   "year": 2024,
+   "authors": "Rangan Gupta, Sayar Karmakar, Christian Pierdzioch",
+   "title": "Safe Havens, Machine Learning, and the Sources of Geopolitical Risk: A Forecasting Analysis Using Over a Century of Data",
+   "venue": "Computational Economics 64(1), 487-513",
+   "url": "https://ideas.repec.org/a/kap/compec/v64y2024i1d10.1007_s10614-023-10452-w.html",
+   "question": "Does country-level geopolitical risk help forecast the volatility of gold, and of oil and silver?",
+   "finding": "Monthly 1915-2021: using threats, acts and 39 country GPR series improves volatility forecasts, especially with random forests; responses are heterogeneous across countries and nonlinear. The extension finds predictive value of country GPR for silver volatility (1915-2021).",
+   "use": "Supports using country GPR for volatility (band width) rather than for the direction of the price.",
+   "cite": "Gupta et al. (2024)"
+  },
+  {
+   "id": "martins_2024",
+   "group": "geopolitics",
+   "year": 2024,
+   "authors": "Antonio Miguel Martins",
+   "title": "How do commodity futures respond to Ukraine-Russia, Taiwan Strait and Hamas-Israel crises? An analysis using event study approach",
+   "venue": "Studies in Economics and Finance 42(2), 201-217",
+   "url": "https://ideas.repec.org/a/eme/sefpps/sef-03-2024-0140.html",
+   "question": "How do commodity futures indices react to recent high-GPR events?",
+   "finding": "Positive abnormal returns for three of four events. The exception is Pelosi's visit to Taiwan (2 Aug 2022), with significantly negative abnormal returns, consistent with a growth or demand channel rather than a supply channel.",
+   "use": "Supports the board's distinction between supply-threat events (positive for the metal) and demand-threat events (negative); own data show palladium -5.1% on 2 Aug 2022.",
+   "cite": "Martins (2024)"
+  },
+  {
+   "id": "raza_et_al_2024",
+   "group": "geopolitics",
+   "year": 2024,
+   "authors": "Syed Ali Raza, Khaled Guesmi, Ramzi Benkraiem, Rija Anwar",
+   "title": "Precious metals and currency markets during the Russia-Ukraine conflict's inflationary periods",
+   "venue": "Research in International Business and Finance 67(A), 102138",
+   "url": "https://ideas.repec.org/a/eee/riibaf/v67y2024ipas0275531923002647.html",
+   "question": "How connected were gold, palladium, platinum and silver with major currencies from 24 Jan to 31 May 2022, and did GPR drive this?",
+   "finding": "TVP-VAR: platinum transmitted strong spillovers to most currencies, the yen was a net transmitter, and Granger and BDS tests show that GPR caused the spillover connectedness between precious metals and currencies.",
+   "use": "Short-sample evidence that GPR worked through cross-market linkages in 2022; supports watching the dollar alongside GPR.",
+   "cite": "Raza et al. (2024)"
+  },
+  {
+   "id": "xu2024",
+   "group": "palladium",
+   "year": 2024,
+   "authors": "Xu, X. and Zhang, Y.",
+   "title": "Platinum and palladium price forecasting through neural networks",
+   "venue": "Communications in Statistics - Simulation and Computation 54(8), 2959-2973",
+   "url": "https://api.crossref.org/works/10.1080/03610918.2024.2330700",
+   "question": "Can neural networks forecast platinum and palladium prices?",
+   "finding": "Reports accuracy as relative RMSE of price levels (as indexed: about 1.9% for platinum and 3.6% for palladium); full text and abstract could not be opened, so the benchmark and design are UNVERIFIED.",
+   "use": "Illustrates the level-error pitfall: a one-day-ahead no-change forecast of palladium has a similar error (daily volatility about 2.4%), so such numbers say nothing without a random-walk comparison.",
+   "metals": [
+    "palladium"
+   ],
+   "cite": "Xu & Zhang (2024)"
+  },
+  {
+   "id": "lamprecht2025",
+   "group": "commodities",
+   "year": 2025,
+   "authors": "Lamprecht, J. C.",
+   "title": "Forecast survey: Unearthing the wisdom in the crowd",
+   "venue": "LBMA Alchemist, issue 118",
+   "url": "https://www.lbma.org.uk/alchemist/issue-118/forecast-survey-unearthing-the-wisdom-in-the-crowd",
+   "question": "How accurate are the LBMA annual precious-metal forecasts, 1997-2024?",
+   "finding": "The median forecast missed the annual average price by about 9% in absolute terms; directional calls were right 89% of the time in consensus-bullish years and 57% in bearish or neutral ones; about 17% of analysts with over ten years in the survey beat the median. No comparison with a no-change forecast is given.",
+   "use": "Our no-change benchmark gives 8.7% (gold), 10.5% (silver) and 14.7% (palladium) for 2002-2025, so bank targets are shown as context, not scored.",
+   "cite": "Lamprecht (2025)"
+  },
+  {
+   "id": "parnes_parnes_2025",
+   "group": "geopolitics",
+   "year": 2025,
+   "authors": "Dror Parnes, Sapir S. Parnes",
+   "title": "Hedging geopolitical risks with diverse commodities",
+   "venue": "International Review of Financial Analysis 102, 104129",
+   "url": "https://ideas.repec.org/a/eee/finana/v102y2025ics1057521925002169.html",
+   "question": "How do 14 commodity futures (including gold, silver and platinum, not palladium) and two indices relate to GPR, acts and threats in 2000-2023?",
+   "finding": "Many links in returns and volatility; long or short positions in some contracts can hedge geopolitical hazards. Information in GPR measures persists for up to about four days, and some results link to contango and backwardation cycles.",
+   "use": "Supports multi-day event windows (the board's 5-day window) and suggests watching futures-curve shape when GPR jumps.",
+   "cite": "Parnes & Parnes (2025)"
+  },
+  {
+   "id": "radomski2026",
+   "group": "silver",
+   "year": 2026,
+   "authors": "Radomski, P.",
+   "title": "London's silver is running out of room",
+   "venue": "Kitco Commentaries, 23 April 2026",
+   "url": "https://www.kitco.com/opinion/2026-04-23/londons-silver-running-out-room",
+   "question": "What caused the October 2025 London silver squeeze and what does the World Silver Survey 2026 report?",
+   "finding": "One-month lease rates spiked to about 39% (normally below 1%) as ETPs held 83% of London stocks, leaving a free float of about 136 Moz (17%); about 225 Moz moved from London to New York on tariff fears (Dec 2024-Oct 2025), and 2025 was the fifth deficit year (40.3 Moz). Lease rates were back to 2-3% by early 2026. This is commentary citing the survey, not peer-reviewed.",
+   "use": "Context for squeeze risk in silver; lease rates and London free float would be useful but unscored indicators if a free source exists.",
+   "metals": [
+    "silver"
+   ],
+   "cite": "Radomski (2026)"
+  },
+  {
+   "id": "silverinstitute2026",
+   "group": "gold-link",
+   "year": 2026,
+   "authors": "The Silver Institute (no author named in the document)",
+   "title": "Is the Gold:Silver Ratio Relevant Today",
+   "venue": "Industry report, The Silver Institute, July 2026 (not peer-reviewed)",
+   "url": "https://silverinstitute.org/wp-content/uploads/2026/07/Is-the-Gold-Silver-Ratio-Relevant-Today.pdf",
+   "question": "Is the gold/silver ratio mean-reverting, around what level, and what moves it?",
+   "finding": "Since 1971 the daily range is 16.7 to 125.7 and the median of monthly averages is 62.9. The correlation of daily returns in 2005/06-2026 is 0.795. A Johansen test on 1970-May 2026 gives an equilibrium of 59.65 and a 17.3-month half-life, with gold doing the adjusting. The dollar explains little of the ratio, and the PMI has an adjusted R² of 0.058. The report notes a possible upward regime shift since 2022 from central-bank gold buying, and the Jan 2026 low of 45.6.",
+   "use": "Source for the long-history annotations and one published equilibrium. Our own out-of-sample tests are less favourable, so show its number as one estimate.",
+   "metals": [
+    "silver"
+   ],
+   "cite": "Silver Institute (2026)"
+  }
+ ],
+ "notes": {
+  "silver": {
+   "method": "Silver has a daily option-implied volatility index (Cboe VXSLV, from SLV options, since 2022), so its forecast width blends recent and implied volatility, as on the gold board. Two challengers run beside the board from 10 December 2026, fixed in advance and never retuned: 'heavy tails' (the board with Student t of 5 degrees of freedom at every horizon) and 'ratio' (the board plus a pull of the gold/silver ratio toward its long-run median, with a 36-month half-life). Their live scores appear once forecasts mature.",
+   "gold": "Gold explains about 60% of silver's weekly moves, so silver's price chart carries gold as a light reference line. The link is strongest when rates and the dollar drive everything, as in 2026 (correlation 0.85), and weakest in squeezes, as in 2025 (0.62). A beta estimated in one regime misleads in the next.",
+   "geopolitics": "Silver's supply is spread out (Mexico, Peru and China mine about half) and three quarters of it is a by-product of copper, lead, zinc and gold mining, so country risk has barely moved it. Its geopolitics runs through trade policy and the vaults: US tariff fears drew about 225 Moz into New York in 2025 and set up the London squeeze. In crises silver behaves as levered gold, with a beta near 1.9 in 2026, so it magnifies gold's move in either direction.",
+   "policy": "For silver, three policy channels matter most today: the Fed's path and the dollar, India's import regime (a 15% duty since May 2026 and import permits since October), and the US threat of Section 232 tariffs, which pulled metal into New York in 2025 and drove the London squeeze. China's solar policy matters for the industrial half of demand."
+  },
+  "palladium": {
+   "method": "There is no free option-implied volatility for palladium, so its forecast width rests on recent realised volatility alone, reverting to the long-run level. Only the first two NYMEX contracts trade, so the 'futures' yardstick uses near-term carry and realised volatility. One challenger runs beside the board from 10 December 2026, fixed in advance: 'heavy tails' (Student t of 5 degrees of freedom at every horizon). Its live scores appear once forecasts mature.",
+   "gold": "Palladium's tie to gold is loose and unstable: correlation 0.40 since 2000, though 0.74 in 2026 as rates and the dollar pulled all metals down together. That tie has broken twice before. The platinum ratio says more about palladium than the gold ratio, because the two metals substitute in catalysts.",
+   "geopolitics": "Russia and South Africa mined 79% of the world's palladium in 2025 (43% and 36%). Russia-specific scares lifted palladium sharply, by 22% in the days after the 2022 invasion, but the premium was gone within weeks as Nornickel found other routes; later sanctions and the US duty case moved it no more than ordinary weekly noise. With small surpluses expected for 2026 and 2027, a given disruption should move the price less than in 2022; that is an inference, not an estimate.",
+   "policy": "For palladium, car rules dominate: US emissions standards were rolled back in 2026, the EU is softening its 2035 target, and China taxes new-energy vehicles again. Russia supplies about 40% of mined palladium and is not sanctioned; a US anti-dumping case failed at the ITC in May 2026."
+  }
+ }
+}

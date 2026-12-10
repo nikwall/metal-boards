@@ -1,0 +1,570 @@
+{
+ "checked": "2026-12-10",
+ "events": [
+  {
+   "id": "fed_policy",
+   "metals": [
+    "silver",
+    "palladium"
+   ],
+   "group": "policy",
+   "name": "US monetary policy: Fed path, Fed chair, real rates, dollar",
+   "mechanism": "Higher expected policy rates and a stronger dollar raise the cost of carrying non-yielding metal and push investment flows out. Weaker for palladium (about 80% industrial demand), where rates also act via car financing.",
+   "evidence": "Warsh nomination 30 Jan 2026: silver -31% and palladium -16% in one day (own Yahoo data; InvestmentNews). Own daily DXY betas 2025-26: silver -1.95 (95% CI -2.93 to -0.98), palladium -0.98 (-1.74 to -0.22). Daily real-yield beta not distinguishable from zero (silver -0.23% per +10bp, CI -0.93 to +0.48). Scheduled FOMC days show no excess volatility (n=16). Literature: about -0.6% commodity prices per +10bp surprise (Scrimgeour 2015).",
+   "state": "FOMC hiked 25bp to 4.00-4.25% on 9 Dec 2026 (12-0). SEP median 4.6% for end-2027 (central tendency 4.6-4.9%). Chair Kevin Warsh. 10y TIPS 2.81% (+88bp in 2026). DXY about 105.5. Silver about $44.6, palladium about $920.",
+   "state_date": "2026-12-09",
+   "trajectory": "Cut to 3.50-3.75% (Dec 2025), hold, hike to 3.75-4.00% (16 Sep 2026), hold with two hawkish dissents (28 Oct 2026), hike to 4.00-4.25% (9 Dec 2026).",
+   "projection": "About two more 25bp hikes by end-2027 (SEP median). BofA: three hikes before March 2027 and a 2027 silver average of $61.88. World Bank: 2027 silver average $62, with tighter US policy the main downside risk.",
+   "projection_source": "Federal Reserve SEP Dec 2026 https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm ; BofA via Kitco https://www.kitco.com/news/article/2026-12-03/gold-faces-challenging-road-back-5000-bofas-michael-widmer",
+   "indicator": {
+    "name": "10-year TIPS real yield (plus fed funds target and DXY)",
+    "publisher": "US Treasury (daily real yield curve)",
+    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/",
+    "frequency": "daily"
+   },
+   "importance": "high",
+   "sources": [
+    "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+    "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+    "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+    "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
+    "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
+    "https://www.nationthailand.com/news/world/40072859",
+    "https://www.investmentnews.com/equities/silver-suffers-historic-flash-crash-while-us-equity-futures-slip-following-fed-chair-nomination/265085",
+    "https://tradingeconomics.com/commodity/silver/news/606034",
+    "https://tradingeconomics.com/commodity/palladium/news/607191",
+    "https://www.kitco.com/news/article/2026-11-05/world-bank-sees-gold-holding-above-4000-through-2028-warns-silver-faces"
+   ]
+  },
+  {
+   "id": "india_silver_imports",
+   "metals": [
+    "silver"
+   ],
+   "group": "policy",
+   "name": "India's silver import regime: duty and import authorisation",
+   "mechanism": "India is the largest silver consumer and imports more than 80% of its needs. Duties and licences cut official imports, move local premiums and divert demand to smuggling and recycling, removing or adding a marginal global buyer.",
+   "evidence": "FY2025/26 imports a record $12bn (vs $4.8bn). May 2026 imports -94% y/y in volume (33 t) after the curbs. Global price: +4.3% on 13 May but -9.8% over three days, confounded. Gold literature: bar import demand inelastic, so tariffs leak (Mukherjee et al. 2017).",
+   "state": "Duty 15% (10% basic duty + 5% cess) since 13 May 2026. Nearly all silver forms need prior authorisation. About 6,500 t of permits issued for six months (Reuters, 22 Oct 2026). Premiums fell to $0.45/oz.",
+   "state_date": "2026-10-22",
+   "trajectory": "Duty cut to 6% in 2024, reversed to 15% in May 2026. Restrictions in May-June 2026, then a large permit allocation in Oct 2026.",
+   "projection": "No published forecast. Permit window ends around April 2027. Budget (customarily 1 Feb) is the usual venue for duty changes.",
+   "projection_source": null,
+   "indicator": {
+    "name": "India silver imports, HS 7106 (value and quantity)",
+    "publisher": "Ministry of Commerce and Industry, Export Import Data Bank",
+    "url": "https://tradestat.commerce.gov.in/",
+    "frequency": "monthly"
+   },
+   "importance": "high",
+   "sources": [
+    "https://www.kitco.com/news/off-the-wire/2026-06-15/indias-silver-imports-hit-over-three-year-low-may-after-import-curbs",
+    "https://www.kitco.com/news/article/2026-05-13/indias-15-import-tariffs-gold-and-silver-will-impact-precious-metals-demand",
+    "https://www.kitco.com/news/off-the-wire/2026-10-22/india-permits-large-silver-imports-despite-weak-domestic-demand",
+    "https://ideas.repec.org/a/eee/jrpoli/v51y2017icp183-193.html"
+   ]
+  },
+  {
+   "id": "us_232_tariff_threat",
+   "metals": [
+    "silver",
+    "palladium"
+   ],
+   "group": "policy",
+   "name": "US tariff threat: Section 232 processed critical minerals and the 2025 critical-minerals list",
+   "mechanism": "A possible US import duty opens a COMEX premium, pulls metal into CME vaults, drains London free float, spikes lease rates and creates squeeze risk. Mostly spread and volatility effects, with occasional violent price effects.",
+   "evidence": "CME silver stocks peaked at 531.9 Moz (Oct 2025) and fell to 315.2 Moz (end-Apr 2026), unwinding all tariff-driven inflows since Dec 2024. London free float about 305 to 125 Moz (Oct 2025). Lease rates from under 1% to about 39%. No-tariff news on 15 Jan 2026: silver -7.4% intraday high-to-low, close +1.1%.",
+   "state": "Silver added to the USGS critical-minerals list (7 Nov 2025); palladium and platinum already listed. Proclamation of 14 Jan 2026: no tariffs, negotiate agreements and price floors, report within 180 days. No tariff on precious metals reported as of May 2026; no post-July 2026 action found (unverified).",
+   "state_date": "2026-05-05",
+   "trajectory": "Probe opened 15 Apr 2025, then 2025 stock migration and Oct 2025 squeeze, no-tariff decision Jan 2026, inventories normalised by spring 2026.",
+   "projection": "No forecast. The proclamation allows tariffs or minimum import prices at any time if negotiations fail.",
+   "projection_source": null,
+   "indicator": {
+    "name": "CME silver and palladium warehouse stocks (plus COMEX-LBMA spread, LBMA London vault data)",
+    "publisher": "CME Group",
+    "url": "https://www.cmegroup.com/delivery_reports/Silver_stocks.xls",
+    "frequency": "daily"
+   },
+   "importance": "medium",
+   "sources": [
+    "https://www.doi.gov/pressreleases/interior-department-releases-final-2025-list-critical-minerals",
+    "https://www.whitehouse.gov/fact-sheets/2026/01/fact-sheet-president-donald-j-trump-directs-negotiations-to-adjust-imports-of-processed-critical-minerals-and-their-derivative-products-into-the-united-states/",
+    "https://think.ing.com/articles/trump-puts-silver-tariffs-on-hold/",
+    "https://www.fxstreet.com/analysis/the-silver-market-has-stabilized-but-remains-at-risk-for-additional-squeezes-202605052159",
+    "https://www.kitco.com/news/article/2025-10-23/london-faces-150-million-oz-silver-shortfall-amid-comex-drain-insider",
+    "https://www.stonex.com/en/market-intelligence/tariffs-and-turmoil-send-shockwaves-through-silver/",
+    "https://www.silverbullion.com.sg/Articles/Detail/The-Last-Silver-Squeeze-Was-a-Rescue-The-Next-One-Needs-a-Licence/11972"
+   ]
+  },
+  {
+   "id": "china_pv_policy",
+   "metals": [
+    "silver"
+   ],
+   "group": "policy",
+   "name": "China's solar policy and silver demand from photovoltaics",
+   "mechanism": "PV paste is about 16% of silver demand. Installation policy sets panel volume, and policy-driven margin pressure plus high silver prices accelerate thrifting and copper substitution.",
+   "evidence": "PV silver demand 186.6 Moz in 2025 (-6%), forecast about 151 Moz in 2026 (-19%; Nov review about -20%). China installations Jan-Oct 2026 123.7 GW (-51.1% y/y). Silver is about 17% of TOPCon module cost at $60/oz. Silver-limited PV capacity about 227-377 GW/yr at 20% of 2019 supply (Zhang et al. 2021).",
+   "state": "PV export VAT rebate removed from 1 Apr 2026 (battery rebate 6%, to 0 on 1 Jan 2027). China installations down about half y/y. BofA calls solar a significant headwind for silver.",
+   "state_date": "2026-11-26",
+   "trajectory": "Record 315 GW in 2025 (rush before pricing reform), then a collapse in 2026. Silver loadings per cell expected -15 to -20% in 2026.",
+   "projection": "Metals Focus: silver market near balance or small surplus in 2027, partly on weaker PV. No verified 2027 installation forecast.",
+   "projection_source": "Metals Focus via Kitco, 13 Nov 2026 https://www.kitco.com/news/article/2026-11-13/silver-market-remains-resilient-despite-price-volatility-and-weakening",
+   "indicator": {
+    "name": "China new PV capacity additions (GW)",
+    "publisher": "National Energy Administration (via Mercom/pv magazine/SMM)",
+    "url": "https://www.nea.gov.cn/",
+    "frequency": "monthly"
+   },
+   "importance": "medium",
+   "sources": [
+    "https://www.pv-magazine.com/2026/04/15/silver-demand-from-pv-industry-expected-to-drop-19-this-year/",
+    "https://mercomindia.com/china-adds-124-gw-of-solar-capacity-in-january-october-2026-down-51-yoy",
+    "https://www.fxstreet.com/analysis/silver-gets-a-little-breathing-room-in-solar-panels-202612011934",
+    "https://www.kitco.com/news/article/2026-11-13/silver-market-remains-resilient-despite-price-volatility-and-weakening",
+    "https://www.pv-tech.org/chinas-ministry-of-finance-to-remove-export-tax-rebates-for-solar-pv-products-in-april-2026/"
+   ]
+  },
+  {
+   "id": "china_silver_export_licensing",
+   "metals": [
+    "silver"
+   ],
+   "group": "policy",
+   "name": "China's silver export licensing (state-trading qualification list 2026-27)",
+   "mechanism": "China refines more than half of world silver and exported about 5,100 t in 2025. A licence regime gives Beijing a throttle and adds a tail-risk premium and Shanghai-London segmentation.",
+   "evidence": "MOFCOM Announcement 2025 No. 68 (26 Oct 2025): 44 qualified exporters for 2026-27. Exports not cut: Jan-Sep 2026 3,341 t (-8.2% y/y). Announcement day: silver -3.8%, gold -2.9% (no supply-shock signature). Claims of 60-70% supply cuts unsupported.",
+   "state": "MOFCOM's 2027 arrangements (29 Oct 2026) keep silver under export licensing with quota management suspended.",
+   "state_date": "2026-10-29",
+   "trajectory": "Quotas (2000-2018), then licences (from 2019), then a stricter qualification list for 2026-27. Administrative, not yet quantitative.",
+   "projection": "No forecast. Next qualification round for 2028-29 expected around Oct 2027 if the pattern repeats (inference).",
+   "projection_source": null,
+   "indicator": {
+    "name": "China unwrought silver exports and imports (HS 7106.91)",
+    "publisher": "General Administration of Customs of China (via SMM)",
+    "url": "http://stats.customs.gov.cn/",
+    "frequency": "monthly"
+   },
+   "importance": "low",
+   "sources": [
+    "https://www.globaltimes.cn/page/202610/1373267.shtml",
+    "https://news.metal.com/newscontent/104167786-chinas-silver-exports-down-237-mom-imports-increase-735-in-september-2026",
+    "https://www.silverbullion.com.sg/Articles/Detail/The-Last-Silver-Squeeze-Was-a-Rescue-The-Next-One-Needs-a-Licence/11972"
+   ]
+  },
+  {
+   "id": "usmca_mexico",
+   "metals": [
+    "silver"
+   ],
+   "group": "policy",
+   "name": "USMCA joint review and Mexican silver supply",
+   "mechanism": "Mexico mines about 20% of world silver. US-Mexico trade friction or Mexican mining policy raises supply-access risk for US-bound flows.",
+   "evidence": "Mexico 172.9 Moz in 2025 of 846.6 Moz world mine supply. No tariff on silver. Copper concentrates (carrying by-product silver) excluded from the 50% copper tariff. No measured price effect.",
+   "state": "At the 1 Jul 2026 review the US declined to confirm a 16-year extension. The treaty is in force to 2036 with annual reviews.",
+   "state_date": "2026-07-16",
+   "trajectory": "From a settled outlook to annual uncertainty in 2026.",
+   "projection": "Next annual review around 1 Jul 2027. No forecast.",
+   "projection_source": null,
+   "indicator": {
+    "name": "US imports of silver (HS 7106) from Mexico",
+    "publisher": "US Census Bureau international trade API",
+    "url": "https://api.census.gov/data/timeseries/intltrade/imports/hs",
+    "frequency": "monthly"
+   },
+   "importance": "low",
+   "sources": [
+    "https://www.kitco.com/opinion/2026-07-16/silvers-mexico-problem-fifth-supply-reviewed-every-year"
+   ]
+  },
+  {
+   "id": "us_vehicle_rules",
+   "metals": [
+    "palladium"
+   ],
+   "group": "policy",
+   "name": "US vehicle rules: GHG standards, Tier 4 criteria pollutants, CAFE, EV tax credit",
+   "mechanism": "About 80% of palladium demand is gasoline-car autocatalysts. Weaker GHG, CAFE and EV support lengthens ICE and hybrid life (more demand). Delaying Tier 4 avoids higher PGM loadings per car (less demand).",
+   "evidence": "US EV share about 6.4% in Q3 2026 (-39.5% y/y in units), electrified about 25%. JM: rule changes extend autocatalyst use, yet palladium demand -9% in 2026 and a swing from a -416 koz deficit (2025) to a +214 koz surplus (2026). EPA rescission day: palladium -5.0% on a broad selloff (silver -10.3%), not attributable.",
+   "state": "Vehicle GHG standards rescinded (final 12 Feb 2026). Tier 4 delay to MY2029 proposed 14 May 2026, not final. CAFE reset final 28 Sep 2026 (34.9 mpg by MY2031 vs 50.4; penalties zero). EV credit ended Sep 2025.",
+   "state_date": "2026-09-28",
+   "trajectory": "Since mid-2025 every US lever has turned away from forced electrification.",
+   "projection": "No palladium-specific forecast. Watch the Tier 4 Part 1 final rule, the Part 2 proposal and D.C. Circuit litigation.",
+   "projection_source": null,
+   "indicator": {
+    "name": "US EV share of new-vehicle sales",
+    "publisher": "Cox Automotive / Kelley Blue Book",
+    "url": "https://www.coxautoinc.com/market-insights/",
+    "frequency": "quarterly"
+   },
+   "importance": "high",
+   "sources": [
+    "https://www.epa.gov/regulations-emissions-vehicles-and-engines/final-rule-rescission-greenhouse-gas-endangerment",
+    "https://www.epa.gov/regulations-emissions-vehicles-and-engines/revision-tier-4-criteria-pollutant-standards-part-1",
+    "https://www.opb.org/article/2026/09/28/the-trump-administration-weakens-car-fuel-efficiency-standards/",
+    "https://www.coxautoinc.com/market-insights/q3-2026-ev-sales/",
+    "https://matthey.com/media/2026/johnson-matthey-publishes-2026-pgm-market-report1"
+   ]
+  },
+  {
+   "id": "eu_car_co2_euro7",
+   "metals": [
+    "palladium"
+   ],
+   "group": "policy",
+   "name": "EU CO2 targets for cars (2035 revision) and Euro 7",
+   "mechanism": "Softening the 2035 zero-emission target keeps PHEVs and range extenders (with autocatalysts) on sale after 2035. Euro 7 tightens durability and real-world limits, pushing loadings per gasoline car up at the margin.",
+   "evidence": "Commission proposal day (16 Dec 2025): palladium +2.1% (3-day +8.7%) vs gold -0.1%. ENVI vote (4 Nov 2026): palladium +7.2% vs gold +3.3%. The clearest policy-signed palladium excess returns in the sample, but single events within broad rallies.",
+   "state": "ENVI backed an 87.5% cut for cars (from 100%) and 80% for vans on 4 Nov 2026. Plenary and Council still needed; December plenary outcome not found. Euro 7 applies to new types from 29 Nov 2026 and to all new registrations from 29 Nov 2027.",
+   "state_date": "2026-11-04",
+   "trajectory": "100% (2023 law), then 90% (Commission, Dec 2025), then 87.5% (ENVI, Nov 2026).",
+   "projection": "Trilogue agreement in 2027 plausible (unverified). Euro 7 mandatory for all new cars on 29 Nov 2027.",
+   "projection_source": null,
+   "indicator": {
+    "name": "EU new car registrations by power source (BEV/PHEV/HEV/petrol)",
+    "publisher": "ACEA",
+    "url": "https://www.acea.auto/",
+    "frequency": "monthly"
+   },
+   "importance": "medium",
+   "sources": [
+    "https://www.euronews.com/2026/11/04/meps-deal-another-blow-to-green-deal-with-softer-car-emissions-targets",
+    "https://matthey.com/media/2026/johnson-matthey-publishes-2026-pgm-market-report1"
+   ]
+  },
+  {
+   "id": "china_nev_tax",
+   "metals": [
+    "palladium"
+   ],
+   "group": "policy",
+   "name": "China NEV tax policy",
+   "mechanism": "Tax incentives for BEVs and PHEVs in the largest car market set the gasoline/NEV mix. PHEVs carry autocatalysts; BEVs do not.",
+   "evidence": "NEV purchase tax 5% from 1 Jan 2026 (cap 15,000 yuan), after a full exemption. Battery consumption tax 2% from Sep 2026, 4% from Sep 2027. Vehicle-and-vessel tax benefits for PHEVs and range extenders end 1 Jan 2027. No measured palladium price effect.",
+   "state": "Half-rate purchase tax through 31 Dec 2027. PHEV-specific perks being removed.",
+   "state_date": "2026-09-04",
+   "trajectory": "Exemption (to 2025), then half rate (2026-27), then taper.",
+   "projection": "Policy for 2028 onward not yet announced.",
+   "projection_source": null,
+   "indicator": {
+    "name": "China NEV retail penetration",
+    "publisher": "China Passenger Car Association (CPCA)",
+    "url": "http://www.cpcaauto.com/",
+    "frequency": "monthly"
+   },
+   "importance": "medium",
+   "sources": [
+    "https://www.electrive.com/2026/09/04/china-further-reduces-tax-incentives-for-evs/"
+   ]
+  },
+  {
+   "id": "russia_sanctions_pgm",
+   "metals": [
+    "palladium"
+   ],
+   "group": "policy",
+   "name": "Russia sanctions and Western measures on Russian PGMs",
+   "mechanism": "Russia (Nornickel) produces about 40% of mined palladium. Sanctions or delivery bans would cut accessible supply. Peace-linked relief would remove a risk premium.",
+   "evidence": "+9% in one day on reports the US asked the G7 to consider palladium sanctions (24 Oct 2024). LPPM suspension spike on 8 Apr 2022 that did not persist. Event study of the 2022 invasion: significant palladium effect (Umar et al. 2022). EU 20th package day: palladium -4.1%.",
+   "state": "EU 20th package (23 Apr 2026) bans more Russian metals (copper, aluminium, steel scrap) and Murmansk port transactions. Palladium reported as not targeted; final PGM coverage unverified. 21st package: no PGMs. Nornickel 2026 palladium guidance 2.415-2.465 Moz (2025: 2.725 Moz). Peace talks resumed 10-11 Nov 2026 without a ceasefire (unverified).",
+   "state_date": "2026-04-28",
+   "trajectory": "Palladium carved out since 2022. Logistics and payment frictions rising. Russian output falling.",
+   "projection": "No forecast. Two-sided tail: palladium sanction (bullish) or peace-linked relief (bearish).",
+   "projection_source": null,
+   "indicator": {
+    "name": "EU/US sanctions actions on Russian metals",
+    "publisher": "EU Sanctions Map / OFAC",
+    "url": "https://www.sanctionsmap.eu/",
+    "frequency": "event"
+   },
+   "importance": "medium",
+   "sources": [
+    "https://www.kitco.com/news/article/2024-10-24/palladium-prices-soar-9-above-1150-supply-fears-over-potential-russian",
+    "https://platinuminvestment.com/investment-research/perspectives/latest-russia-sanctions-unlikely-to-impact-near-term-pgm-markets-but-there-may-be-longer-term-benefits",
+    "https://www.dlapiper.com/en-ma/insights/publications/global-sanctions-alert/2026/20th-package-of-eu-sanctions-against-russia",
+    "https://eurometal.net/20th-sanctions-package-to-close-eu-market-to-more-russian-metals/",
+    "https://kpmg.com/us/en/taxnewsflash/news/2026/07/eu-21st-sanctions-package-russia.html",
+    "https://www.themoscowtimes.com/2026/04/28/russias-nornickel-reports-sharp-first-quarter-drop-in-metal-output-a92628",
+    "https://www.kitco.com/news/off-the-wire/2026-05-21/us-moves-closer-prohibitive-tariffs-russian-palladium"
+   ]
+  },
+  {
+   "id": "us_adcvd_russian_palladium",
+   "metals": [
+    "palladium"
+   ],
+   "group": "policy",
+   "name": "US AD/CVD case on unwrought palladium from Russia",
+   "mechanism": "About 242% combined duties would have shut Russian metal (27.6 t to the US in 2024) out of the US. The likely effect was rerouting and a US premium, not a global supply cut.",
+   "evidence": "US imports from Russia 20.4 t (2022), 23.8 t (2023), 27.6 t (2024). Event-day palladium moves all within 1 SD: petition -1.0%, AD prelim -0.8%, CVD prelim +0.7%, ITC negative -1.2%. Nornickel expected no long-term price effect.",
+   "state": "Commerce AD final 132.83% (28 Apr 2026), CVD final 109.10% (20 May 2026). ITC negative on 29 May 2026, so no orders. Sibanye-Stillwater filed a CIT summons on 16 Jul 2026.",
+   "state_date": "2026-07-21",
+   "trajectory": "Petition 30 Jul 2025, Commerce prelims Feb/Mar 2026, finals Apr/May 2026, ITC negative May 2026, appeal Jul 2026.",
+   "projection": "A CIT ruling in 2027 is possible but undated. A remand could revive the orders.",
+   "projection_source": null,
+   "indicator": {
+    "name": "US imports of unwrought palladium (HTS 7110.21) from Russia",
+    "publisher": "US Census Bureau international trade API",
+    "url": "https://api.census.gov/data/timeseries/intltrade/imports/hs",
+    "frequency": "monthly"
+   },
+   "importance": "low",
+   "sources": [
+    "https://www.trade.gov/final-determination-ad-investigation-unwrought-palladium-russian-federation",
+    "https://www.trade.gov/final-affirmative-determination-countervailing-duty-investigation-unwrought-palladium-russian",
+    "https://www.trade.gov/preliminary-affirmative-determination-antidumping-duty-investigations-unwrought-palladium-russia",
+    "https://www.trade.gov/preliminary-affirmative-determination-countervailing-duty-investigation-unwrought-palladium-russian",
+    "https://www.kitco.com/news/off-the-wire/2026-05-21/us-moves-closer-prohibitive-tariffs-russian-palladium",
+    "https://miningmx.com/news/pgms/2026-07-21-sibanye-challenges-us-over-russia-palladium-imports/"
+   ]
+  },
+  {
+   "id": "south_africa_power_mining",
+   "metals": [
+    "palladium"
+   ],
+   "group": "policy",
+   "name": "South Africa electricity and mining policy (PGM supply)",
+   "mechanism": "South Africa is the second palladium source after Russia (share not verified). Power outages, tariffs and mining law set output and cost.",
+   "evidence": "Stats SA PGM output about +12% y/y in H1 2026 but -4.3% (May) and -8.4% (Jun); Heraeus calls it recovery, not growth (search summary). No price event study found.",
+   "state": "Eskom 365 days without load-shedding by 16 May 2026. NERSA tariffs +8.76% (Apr 2026), +8.83% approved for 2027/28 (search summary).",
+   "state_date": "2026-05-16",
+   "trajectory": "Power reliability improved since 2024. Costs rising about 9% a year.",
+   "projection": "None found.",
+   "projection_source": null,
+   "indicator": {
+    "name": "Mining: Production and Sales (P2041), PGM index",
+    "publisher": "Statistics South Africa",
+    "url": "https://www.statssa.gov.za/",
+    "frequency": "monthly"
+   },
+   "importance": "low",
+   "sources": [
+    "https://www.engineeringnews.co.za/article/first-half-pgm-supply-shows-recovery-rather-than-sustained-production-growth-heraeus-2026-08-17",
+    "https://businesstech.co.za/news/energy/868416/good-news-for-the-174-year-old-industry-in-south-africa-employing-472000-people/"
+   ]
+  },
+  {
+   "id": "official_sector_buying",
+   "metals": [
+    "silver",
+    "palladium"
+   ],
+   "group": "policy",
+   "name": "Official-sector purchases and strategic stockpiles (Gokhran, US National Defense Stockpile)",
+   "mechanism": "State reserve buying adds non-price-elastic demand.",
+   "evidence": "Gokhran budget 51.5bn RUB a year for 2027-29 (previously 38.9bn), for gold, platinum and palladium; silver not mentioned. Roughly USD 0.5-0.7bn a year, split unknown. US DLA committed $2bn in FY2026; no evidence of silver or palladium buying (search summary).",
+   "state": "Gokhran line continues. Volumes unpublished.",
+   "state_date": "2026-10-02",
+   "trajectory": "Flat budget since 2025.",
+   "projection": "51.5bn RUB a year budgeted for 2027-29.",
+   "projection_source": "Market Power via finance.mail.ru https://finance.mail.ru/article/zakupki-gohrana-v-2027-2029-godah-sostavyat-515-mlrd-ezhegodno-69230545/",
+   "indicator": {
+    "name": "Russian federal budget: Gokhran precious-metals purchase allocation",
+    "publisher": "Ministry of Finance of Russia",
+    "url": "https://minfin.gov.ru/",
+    "frequency": "event"
+   },
+   "importance": "low",
+   "sources": [
+    "https://finance.mail.ru/article/zakupki-gohrana-v-2027-2029-godah-sostavyat-515-mlrd-ezhegodno-69230545/",
+    "https://www.kitco.com/news/article/2024-10-07/russia-looks-beyond-gold-it-plans-build-precious-metals-reserve-next-three"
+   ]
+  },
+  {
+   "id": "war_oil_shock",
+   "metals": [
+    "silver",
+    "palladium"
+   ],
+   "group": "geopolitics",
+   "name": "War-driven oil shock (Strait of Hormuz)",
+   "mechanism": "A war that disrupts oil supply raises inflation expectations. That pushes up the expected policy rate and the dollar and lowers growth. Gold falls on higher real rates; silver and palladium fall more as high-beta, industrially used metals. Palladium is also hit by weaker gasoline-car output.",
+   "evidence": "Own estimate, 27 Feb to 31 Mar 2026: WTI +51%, dollar index +2.4%, gold -11.4%, silver -19.4%, palladium -17.9%. Daily correlation with WTI in Mar-Apr 2026: silver -0.51, palladium -0.38 (2010-2021: +0.21, +0.25). Silver Institute (World Silver Survey 2026): after a brief haven bid, the war acted as a headwind via oil, the dollar and fewer Fed cuts.",
+   "state": "War ongoing. Iran said on 3 Nov 2026 the Strait of Hormuz stays closed until the US lifts its naval blockade. WTI front month $81.7 on 10 Dec 2026, against $67.0 before the war. The Fed raised its target to 4-4.25% on 9 Dec 2026.",
+   "state_date": "2026-12-10",
+   "trajectory": "Ceasefire from 8 Apr, memorandum on 17 Jun, collapse on 8 Jul, hostilities renewed in Sep 2026. Oil below its April peak (month-end $105) but above pre-war levels.",
+   "projection": "No sourced projection for the war or oil in this run.",
+   "projection_source": null,
+   "indicator": {
+    "name": "WTI spot price, Cushing (with IMF PortWatch Hormuz transit counts as a cross-check)",
+    "publisher": "US Energy Information Administration",
+    "url": "https://www.eia.gov/dnav/pet/hist/RWTCD.htm",
+    "frequency": "daily"
+   },
+   "importance": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_Iran_war",
+    "https://silverinstitute.org/wp-content/uploads/2026/04/World-Silver-Survey-2026.pdf",
+    "https://www.kitco.com/news/article/2026-03-02/strong-price-gains-gold-silver-safe-haven-demand",
+    "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+    "https://finance.yahoo.com/markets/commodities/articles/gold-silver-plunge-iran-war-200152447.html"
+   ]
+  },
+  {
+   "id": "russia_country_risk",
+   "metals": [
+    "palladium"
+   ],
+   "group": "geopolitics",
+   "name": "Russia-specific geopolitical risk (supply threat)",
+   "mechanism": "Russia mines about 43% of the world's palladium. Escalation or sanctions talk raises the probability that Russian metal is blocked from Western markets, adding a supply premium. Progress towards peace or sanctions relief removes it.",
+   "evidence": "Own estimates: palladium +22% (28 Feb-29 Aug 2014), +14% (5-20 Apr 2018), +22% (23 Feb-4 Mar 2022), each with gold within +/-3%. Monthly, holding global GPR fixed: Russia GPR +0.65% per sd (-0.27% to +1.56%), global GPR -0.24% (-1.23% to +0.75%). Peace-talk hopes on 14 Mar 2022: palladium -13.6% in a day (Reuters).",
+   "state": "Russia country GPR 1.36 in Nov 2026 (index values are shares of articles in %), against a 0.67 average for 2000-2021 and 3.69 in 2022. No active peace talks; Europe is ready to discuss phased sanctions relief with snapback, but only after a ceasefire (Politico via Meduza, 7 Dec 2026).",
+   "state_date": "2026-12-07",
+   "trajectory": "Elevated and flat; the US has eased some sanctions through a 'diesel deal' while the EU has not.",
+   "projection": "CIA Director Ratcliffe suggested Russia is unlikely to agree to a settlement before spring 2027.",
+   "projection_source": "Meduza, citing Politico, 7 Dec 2026: https://meduza.io/en/news/2026/12/07/europe-ready-to-discuss-lifting-sanctions-on-russia-but-only-after-a-ceasefire",
+   "indicator": {
+    "name": "Country GPR index for Russia (GPRC_RUS)",
+    "publisher": "Caldara and Iacoviello (Federal Reserve Board)",
+    "url": "https://www.matteoiacoviello.com/gpr_files/data_gpr_export.xls",
+    "frequency": "monthly"
+   },
+   "importance": "high",
+   "sources": [
+    "https://www.matteoiacoviello.com/gpr.htm",
+    "https://www.cnbc.com/amp/2022/03/07/gold-markets-palladium-russia-ukraine-crisis.html",
+    "https://www.business-standard.com/article/international/palladium-dives-about-17-as-russia-supply-fears-recede-122031401369_1.html",
+    "https://meduza.io/en/news/2026/12/07/europe-ready-to-discuss-lifting-sanctions-on-russia-but-only-after-a-ceasefire"
+   ]
+  },
+  {
+   "id": "russia_mine_output",
+   "metals": [
+    "palladium"
+   ],
+   "group": "geopolitics",
+   "name": "Russian mine output (Nornickel)",
+   "mechanism": "Nornickel supplies almost all Russian palladium. Lower ore grades and sanctions that cut access to Western mining equipment reduce output without any sudden event. This is a slow geopolitical supply channel.",
+   "evidence": "Nornickel: 2.725 Moz of palladium in 2025; 2026 guidance 2.415-2.465 Moz, cut by depletion and 'a forced switch to alternative mining equipment due to Western sanctions' (Reuters via Mining.com, 28 Jan 2026). Johnson Matthey (14 May 2026): Russian mine production at its lowest for at least two decades in 2026.",
+   "state": "First-half 2026 palladium output reported down year on year; 2026 guidance reaffirmed.",
+   "state_date": "2026-06-23",
+   "trajectory": "Down in 2026; recovery expected from 2027.",
+   "projection": "Russian palladium output 2.6 Moz in 2026 and 2.7 Moz in 2027 (Chernogorskoye ramp-up); global palladium surplus 0.3 Moz in 2026 and 0.2 Moz in 2027, excluding investment.",
+   "projection_source": "Nornickel market review, Reuters via Mining.com, 23 Jun 2026: https://www.mining.com/web/norilsk-nickel-sees-2026-global-palladium-surplus-of-300000-oz/",
+   "indicator": {
+    "name": "Nornickel quarterly production results",
+    "publisher": "Nornickel",
+    "url": "https://nornickel.com/investors/",
+    "frequency": "quarterly"
+   },
+   "importance": "high",
+   "sources": [
+    "https://www.mining.com/web/nornickel-sees-2026-nickel-output-broadly-in-line-with-previous-year",
+    "https://www.mining.com/web/norilsk-nickel-sees-2026-global-palladium-surplus-of-300000-oz/",
+    "https://matthey.com/media/2026/johnson-matthey-publishes-2026-pgm-market-report1"
+   ]
+  },
+  {
+   "id": "south_africa_supply",
+   "metals": [
+    "palladium"
+   ],
+   "group": "geopolitics",
+   "name": "South African supply disruptions (power, floods, labour)",
+   "mechanism": "South Africa mines about 36% of the world's palladium from deep, power-hungry mines. Grid failures, floods and strikes cut output. Price effects have been small because South African ore is platinum-rich and outages are partly offset from stocks.",
+   "evidence": "Own estimates: AMCU strike starting 23 Jan 2014 (about 1.2 Moz of PGMs lost over five months) palladium -5.0% in 5 days, +11.2% over the whole strike to 24 Jun 2014; Amandelbult flooding announced 24 Feb 2025 palladium -4.8% in 1 day, -8.9% in 5 days (in a broad sell-off). USGS: South African PGM output fell an estimated 9% in 2025, partly because of electricity disruptions.",
+   "state": "South African mining output fell 12.7% year on year in Aug 2026, with PGMs the largest drag.",
+   "state_date": "2026-10-13",
+   "trajectory": "Weak in mid-2026 after a rebound early in the year (rebound not verified in this run).",
+   "projection": "None sourced.",
+   "projection_source": null,
+   "indicator": {
+    "name": "Mining production and sales (Stats SA release P2041; download by hand); country GPR for South Africa (GPRC_ZAF) as a cross-check",
+    "publisher": "Statistics South Africa",
+    "url": "https://www.statssa.gov.za/?page_id=1847",
+    "frequency": "monthly"
+   },
+   "importance": "medium",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2014_South_African_platinum_strike",
+    "https://www.valterraplatinum.com/media/press-releases/2025/24-02-2025",
+    "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-platinum-group.pdf",
+    "https://www.ewn.co.za/sa-mining-production-reports-127-plunge-in-august/"
+   ]
+  },
+  {
+   "id": "trade_policy_shock",
+   "metals": [
+    "silver",
+    "palladium"
+   ],
+   "group": "geopolitics",
+   "name": "Tariff and US-China trade shocks (industrial-demand channel)",
+   "mechanism": "Broad tariffs lower expected manufacturing output (electronics, solar, cars), which cuts industrial demand for silver and palladium. On impact this outweighs any haven bid, and a reversal of the tariffs reverses the move.",
+   "evidence": "Own estimates: 2-8 Apr 2025 silver -14.2%, palladium -9.9%, gold -5.6%; after the 9 Apr pause, +8.9% and +10.3% in 5 days. In Apr 2025 silver's daily correlation was 0.75 with copper and 0.48 with gold. Precious metals were exempt from the tariffs (Kitco, 3 Apr 2025).",
+   "state": "Monthly TPU 249 in Nov 2026 (2010-2019 mean 62); 30-day mean of the daily index 194 on 7 Dec 2026.",
+   "state_date": "2026-12-07",
+   "trajectory": "Well below the Apr 2025 peak of 1,151 but still about four times its 2010-2019 level.",
+   "projection": "None.",
+   "projection_source": null,
+   "indicator": {
+    "name": "Trade Policy Uncertainty index (TPU_DAILY and TPU_MONTHLY sheets)",
+    "publisher": "Caldara, Iacoviello et al. (Federal Reserve Board)",
+    "url": "https://www.matteoiacoviello.com/tpu_files/tpu_web_latest.xlsx",
+    "frequency": "daily"
+   },
+   "importance": "high",
+   "sources": [
+    "https://www.matteoiacoviello.com/tpu.htm",
+    "https://en.wikipedia.org/wiki/Liberation_Day_tariffs",
+    "https://www.kitco.com/news/article/2025-04-03/gold-and-silver-slide-markets-digest-exemptions-trumps-reciprocal-tariffs"
+   ]
+  },
+  {
+   "id": "mexico_mining_policy",
+   "metals": [
+    "silver"
+   ],
+   "group": "geopolitics",
+   "name": "Mexican mining policy and local conflict",
+   "mechanism": "Mexico is the largest silver producer. Grants no longer issued, cancelled concessions and community blockades slowly cut output over years, not days.",
+   "evidence": "Mexico's output fell 5% in 2025, its third consecutive annual decline (World Silver Survey 2026). The government recovered 1,126 concessions (889,512 ha) and says 'we will not open new mines' (Mexico Business News, 17 Feb 2026). Own estimate: Mexico country GPR -0.10% per sd per month for silver (-0.87% to +0.66%).",
+   "state": "No new mining concessions; 2023 mining-law reform in force without implementing regulation (unverified in this run); a 12-day community blockade at Endeavour's Terronera mine in Aug 2026.",
+   "state_date": "2026-08-28",
+   "trajectory": "Slowly declining share of world supply (20.4% in 2025).",
+   "projection": "None sourced.",
+   "projection_source": null,
+   "indicator": {
+    "name": "Country GPR index for Mexico (GPRC_MEX); INEGI monthly mining production (by hand, the site blocks bots)",
+    "publisher": "Caldara and Iacoviello; INEGI",
+    "url": "https://www.matteoiacoviello.com/gpr_files/data_gpr_export.xls",
+    "frequency": "monthly"
+   },
+   "importance": "low",
+   "sources": [
+    "https://mexicobusiness.news/mining/news/federal-government-recovers-889512ha-mining-concessions",
+    "https://www.kitco.com/opinion/2026-08-28/what-cut-silver-output-mexico-peru-and-chile-once",
+    "https://silverinstitute.org/wp-content/uploads/2026/04/World-Silver-Survey-2026.pdf"
+   ]
+  },
+  {
+   "id": "peru_politics",
+   "metals": [
+    "silver"
+   ],
+   "group": "geopolitics",
+   "name": "Peruvian politics and mine conflict",
+   "mechanism": "Peru is the second-largest silver producer, mostly as a by-product of copper and zinc. Political crises and blockades of large copper mines cut by-product silver.",
+   "evidence": "Peru output +7% in 2025 to 130.6 Moz (World Silver Survey 2026); Peruvian silver output -9.0% year on year in Jun 2026 on lower zinc grades, not politics (INEI via Kitco opinion, 28 Aug 2026). Own estimate: Peru country GPR +0.43% per sd per month for silver (-0.31% to +1.17%).",
+   "state": "Runoff on 7 Jun 2026: Fujimori 50.13%, Sanchez 49.86% with 100% counted; Sanchez refused to recognise the result; the electoral board's proclamation was due 3 Jul 2026 (its outcome is not verified here).",
+   "state_date": "2026-06-30",
+   "trajectory": "Contested transition.",
+   "projection": "None.",
+   "projection_source": null,
+   "indicator": {
+    "name": "INEI monthly production (metallic mining subsector) and country GPR for Peru (GPRC_PER)",
+    "publisher": "Instituto Nacional de Estadistica e Informatica",
+    "url": "https://www.inei.gob.pe/",
+    "frequency": "monthly"
+   },
+   "importance": "low",
+   "sources": [
+    "https://www.aljazeera.com/news/2026/6/30/keiko-fujimori-leads-in-peruvian-presidential-race-as-vote-count-concludes",
+    "https://www.kitco.com/opinion/2026-08-28/what-cut-silver-output-mexico-peru-and-chile-once",
+    "https://silverinstitute.org/wp-content/uploads/2026/04/World-Silver-Survey-2026.pdf"
+   ]
+  }
+ ]
+}
